@@ -310,18 +310,24 @@ function decoration(app, W, Hc) {
 }
 
 function appCard(app, synced, { W = 500, flagship = false } = {}) {
-  const Hc = 214;
-  const iconSize = flagship ? 120 : 92;
-  const ix = flagship ? 36 : 24, iy = flagship ? 40 : 46;
-  const tx = ix + iconSize + (flagship ? 34 : 22);
-  const textW = flagship ? 560 - tx + 120 : W - tx - 24;
-  const maxChars = Math.floor(textW / 7.2);
-  const desc = wrap(app.description, maxChars).slice(0, 3);
-  const nameSize = flagship ? 34 : 28;
-  const nameW = app.repo.length * nameSize * 0.62;
+  const Hc = flagship ? 256 : 292;
+  const iconSize = flagship ? 118 : 78;
+  const ix = flagship ? 36 : 22, iy = flagship ? 44 : 24;
+  const tx = flagship ? 190 : 116;
+  const nameSize = flagship ? 38 : 30;
+  const nameY = flagship ? 104 : 80;
+  const nameW = app.repo.length * nameSize * 0.6;
   const ver = app.version ? `v${app.version}` : '';
   const updated = app.last ? day(app.last.date) : day(synced);
   const tag = (flagship ? 'FLAGSHIP · ' : '') + app.tag.toUpperCase();
+  const bx = flagship ? tx : 24;
+  const tagSize = flagship ? 20 : 17.5;
+  const tagLines = wrap(app.tagline, flagship ? 60 : 44).slice(0, 2);
+  const tagY = flagship ? 144 : 132;
+  const bulY = tagY + (tagLines.length - 1) * 22 + (flagship ? 32 : 30);
+  const cta = `Get ${app.repo}`;
+  const pillW = cta.length * 8.4 + 54, pillH = 36;
+  const pillX = W - (flagship ? 36 : 22) - pillW, pillY = Hc - (flagship ? 62 : 54);
   const style = `
 .float{animation:float 4.5s ease-in-out infinite alternate}
 @keyframes float{from{transform:translateY(4px)}to{transform:translateY(-6px)}}
@@ -348,37 +354,57 @@ function appCard(app, synced, { W = 500, flagship = false } = {}) {
 @keyframes ember{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-150px);opacity:0}}
 .rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}}
+.shine{animation:shine 3.6s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(-80px)}55%,100%{transform:translateX(${f(pillW + 80)}px)}}
+.halo{animation:halo 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes halo{0%,100%{opacity:.25;transform:scale(1)}50%{opacity:.6;transform:scale(1.06)}}
+.arrow{animation:arrow 1.2s ease-in-out infinite}
+@keyframes arrow{50%{transform:translateX(4px)}}
 `;
   const defs = `<clipPath id="frame"><rect width="${W}" height="${Hc}" rx="18"/></clipPath>
 <radialGradient id="rg" cx="${f((ix + iconSize / 2) / W)}" cy="${f((iy + iconSize / 2) / Hc)}" r="${flagship ? 0.5 : 0.75}"><stop offset="0" stop-color="${app.accent}" stop-opacity=".26"/><stop offset="1" stop-color="${app.accent}" stop-opacity="0"/></radialGradient>
 <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${app.accent}"/><stop offset="1" stop-color="${app.accent2}"/></linearGradient>
+<linearGradient id="pill" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${app.accent}"/><stop offset="1" stop-color="${app.accent2}"/></linearGradient>
+<linearGradient id="shineG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="pillClip"><rect x="${f(pillX)}" y="${pillY}" width="${f(pillW)}" height="${pillH}" rx="${pillH / 2}"/></clipPath>
+<filter id="halo" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="9"/></filter>
 <linearGradient id="sweepG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${app.accent}" stop-opacity="0"/><stop offset="1" stop-color="${app.accent}" stop-opacity=".55"/></linearGradient>
 <linearGradient id="fadeLG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".35" stop-color="#fff" stop-opacity="1"/></linearGradient>
 <mask id="fadeL"><rect width="400" height="${Hc}" fill="url(#fadeLG)"/></mask>
 <filter id="rib" x="-10%" y="-80%" width="120%" height="260%"><feGaussianBlur stdDeviation="6"/></filter>
 <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" fill-opacity=".045"/></pattern>`;
   const P = `M18 .5H${W - 18}A17.5 17.5 0 0 1 ${W - 0.5} 18V${Hc - 18}A17.5 17.5 0 0 1 ${W - 18} ${Hc - 0.5}H18A17.5 17.5 0 0 1 .5 ${Hc - 18}V18A17.5 17.5 0 0 1 18 .5Z`;
-  const footY = Hc - 22;
-  const foot = `● ${app.language}   ·   updated ${updated}`;
+  const bullets = app.bullets.map((b, i) => {
+    const y = bulY + i * (flagship ? 25 : 23);
+    return `<g class="rise" style="animation-delay:${f(0.45 + i * 0.12)}s"><circle cx="${bx + 8}" cy="${y - 4.5}" r="8" fill="${app.accent}" fill-opacity=".16"/><path d="M${bx + 4.2} ${y - 4.6}l2.6 2.7 5-5.4" fill="none" stroke="${app.accent2}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="${bx + 24}" y="${y}" font-size="${flagship ? 15 : 13.5}" class="sans" fill="#c4cad6">${esc(b)}</text></g>`;
+  }).join('');
+  const pillVerX = tx + nameW + 12;
   const body = `<g clip-path="url(#frame)">
 <rect width="${W}" height="${Hc}" fill="${C.bg}"/>
 <rect width="${W}" height="${Hc}" fill="url(#dots)"/>
 <rect width="${W}" height="${Hc}" fill="url(#rg)" class="glow"/>
 ${decoration(app, W, Hc)}
-<ellipse class="shadow" cx="${ix + iconSize / 2}" cy="${iy + iconSize + 10}" rx="${iconSize * 0.34}" ry="5" fill="${app.accent}" opacity=".4"/>
+<ellipse class="shadow" cx="${ix + iconSize / 2}" cy="${iy + iconSize + 9}" rx="${iconSize * 0.34}" ry="4.5" fill="${app.accent}" opacity=".4"/>
 <g class="float">${icon(join(HERE, 'icons', `${app.key}.svg`), app.key, { x: ix, y: iy, size: iconSize })}</g>
-<g class="rise" style="animation-delay:.1s">${mono(tx, flagship ? 58 : 50, tag, { size: 11, cw: 7.4, attrs: `fill="${app.accent}" letter-spacing="1.2"` })}</g>
-<g class="rise" style="animation-delay:.2s"><text x="${tx}" y="${flagship ? 98 : 84}" font-size="${nameSize}" font-weight="800" class="sans" fill="#ffffff" letter-spacing="-.5">${esc(app.repo)}</text>
-${ver ? `<rect x="${f(tx + nameW + 12)}" y="${(flagship ? 98 : 84) - 19}" width="${f(ver.length * 7.6 + 18)}" height="22" rx="11" fill="${app.accent}" fill-opacity=".14" stroke="${app.accent}" stroke-opacity=".45"/>${mono(tx + nameW + 21, (flagship ? 98 : 84) - 3.5, ver, { size: 12, cw: 7.6, attrs: `fill="${app.accent2}" font-weight="700"` })}` : ''}</g>
-<g class="rise" style="animation-delay:.32s">${desc.map((l, i) => `<text x="${tx}" y="${(flagship ? 128 : 110) + i * 19}" font-size="${flagship ? 15.5 : 14}" class="sans" fill="${C.muted}">${esc(l)}</text>`).join('')}</g>
-<line x1="${tx}" y1="${footY - 18}" x2="${W - 24}" y2="${footY - 18}" stroke="#ffffff" stroke-opacity=".06"/>
-<circle class="dot" cx="${tx + 4}" cy="${footY - 4}" r="3.5" fill="${app.accent}"/>
-${mono(tx + 14, footY, foot.slice(2), { size: 11.5, cw: 6.9, attrs: `fill="${C.muted}"` })}
-${mono(W - 24 - 10 * 6.9, footY, 'open repo →', { size: 11.5, cw: 6.9, attrs: `fill="${app.accent2}"` })}
+<g class="rise" style="animation-delay:.1s">${mono(tx, nameY - (flagship ? 44 : 36), tag, { size: 11, cw: 7.4, attrs: `fill="${app.accent}" letter-spacing="1.2"` })}</g>
+<g class="rise" style="animation-delay:.18s"><text x="${tx}" y="${nameY}" font-size="${nameSize}" font-weight="800" class="sans" fill="#ffffff" letter-spacing="-.6">${esc(app.repo)}</text>
+${ver ? `<rect x="${f(pillVerX)}" y="${nameY - 20}" width="${f(ver.length * 7.6 + 18)}" height="22" rx="11" fill="${app.accent}" fill-opacity=".14" stroke="${app.accent}" stroke-opacity=".45"/>${mono(pillVerX + 9, nameY - 4.5, ver, { size: 12, cw: 7.6, attrs: `fill="${app.accent2}" font-weight="700"` })}` : ''}
+<circle class="dot" cx="${f(pillVerX + (ver ? ver.length * 7.6 + 32 : 4))}" cy="${nameY - 9}" r="3" fill="${C.green}"/>
+${mono(pillVerX + (ver ? ver.length * 7.6 + 40 : 12), nameY - 5, `updated ${updated}`, { size: 11, cw: 6.6, attrs: `fill="${C.dim}"` })}</g>
+<g class="rise" style="animation-delay:.3s">${tagLines.map((l, i) => `<text x="${bx}" y="${tagY + i * 22}" font-size="${tagSize}" font-weight="700" class="sans" fill="#f2f4f8" letter-spacing="-.2">${esc(l)}</text>`).join('')}</g>
+${bullets}
+${flagship ? '' : `<line x1="24" y1="${pillY - 14}" x2="${W - 22}" y2="${pillY - 14}" stroke="#ffffff" stroke-opacity=".06"/>`}
+${mono(flagship ? pillX - 16 - 25 * 6.6 : 24, pillY + 22, 'free plan · pro at launch', { size: 11, cw: 6.6, attrs: `fill="${C.muted}"` })}
+<rect class="halo" x="${f(pillX)}" y="${pillY}" width="${f(pillW)}" height="${pillH}" rx="${pillH / 2}" fill="${app.accent}" filter="url(#halo)"/>
+<rect x="${f(pillX)}" y="${pillY}" width="${f(pillW)}" height="${pillH}" rx="${pillH / 2}" fill="url(#pill)"/>
+<g clip-path="url(#pillClip)"><rect class="shine" x="${f(pillX - 60)}" y="${pillY}" width="60" height="${pillH}" fill="url(#shineG)"/></g>
+<text x="${f(pillX + 20)}" y="${pillY + 23.5}" font-size="14.5" font-weight="800" class="sans" fill="#06070b">${esc(cta)}</text>
+<g class="arrow"><path d="M${f(pillX + pillW - 30)} ${pillY + 18}h11m-4.5-4.5 4.5 4.5-4.5 4.5" fill="none" stroke="#06070b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
 </g>
 <path d="${P}" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
 <path d="${P}" fill="none" stroke="url(#bg2)" stroke-width="1.6" pathLength="1000" class="beam" stroke-linecap="round"/>`;
-  return svgDoc(W, Hc, body, { title: `${app.repo} ${ver}: ${app.description}`, style, defs });
+  return svgDoc(W, Hc, body, { title: `${app.repo} ${ver}: ${app.tagline} ${app.bullets.join('. ')}.`, style, defs });
 }
 
 /* ------------------------------------------------------------------ */

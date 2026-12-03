@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="439" viewBox="0 0 1000 439" role="img" aria-label="Before and after: five chores of growing on X, replaced by Aurora, Snip, Sniff, Flock and Pyre">
+<title>Before and after: five chores of growing on X, replaced by Aurora, Snip, Sniff, Flock and Pyre</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+
+.row{animation:row 18s cubic-bezier(.2,.8,.2,1) infinite both}
+@keyframes row{0%{opacity:0;transform:translateX(-10px)}3%{opacity:1;transform:none}90%{opacity:1;transform:none}95%,100%{opacity:0}}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+</style>
+<defs><clipPath id="frame"><rect width="1000" height="439" rx="18"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="439" rx="18" fill="#06070b"/>
+<rect width="1000" height="38" fill="#0c0e14"/>
+<line x1="0" y1="38" x2="1000" y2="38" stroke="#1b1f2b"/>
+<circle cx="22" cy="19" r="6" fill="#ff5f57"/><circle cx="42" cy="19" r="6" fill="#febc2e"/><circle cx="62" cy="19" r="6" fill="#28c840"/>
+<text x="402.5 410.3 418.1 433.7 441.5 449.3 457.1 472.7 488.3 496.1 503.9 511.7 519.5 527.3 535.1 542.9 550.7 558.5 566.3 574.1 581.9 589.7" y="23.5" font-size="13" fill="#8a93a6">gitdiff—your-x-account</text>
+<g class="row" style="animation-delay:0.2s"><text x="28 44.8 53.2 61.6 78.4 86.8 95.2 103.6 120.4 128.8 137.2 145.6 154 162.4 170.8 179.2 187.6 196 204.4 212.8 221.2 238 246.4 263.2 271.6 280 288.4 296.8 305.2 313.6 322 330.4 338.8 347.2 355.6 364 372.4" y="84" font-size="14" fill="#8a93a6">$gitdiffbefore..after--your-x-account</text></g><g class="row" style="animation-delay:0.42s"><rect x="14" y="93" width="972" height="25" rx="4" fill="#388bfd" fill-opacity=".1"/><text x="28 36.4 53.2 61.6 70 78.4 95.2 103.6 112 120.4 137.2 145.6 162.4 170.8 179.2 187.6 196 204.4 212.8 229.6 238 254.8" y="111" font-size="14" fill="#79c0ff">@@-1,5+1,5@@growingonX</text></g><g class="row" style="animation-delay:0.64s"><rect x="14" y="120" width="972" height="25" rx="4" fill="#f85149" fill-opacity="0.12"/>
+<rect x="14" y="120" width="3" height="25" fill="#f85149" fill-opacity=".9"/>
+<text x="30" y="138" font-size="12" fill="#4a5163">1</text>
+<text x="92" y="138" font-size="15" fill="#ffa198" font-weight="700">-</text><text x="116 125 134 143 152 161 170 179 197 206 224 233 242 251 260 278 287 296 314 323 332 341 359 368 377 386 395 413 422 431" y="138" font-size="15" fill="#ffa198" opacity=".85">replyingbyhand,allday,everyday</text></g><g class="row" style="animation-delay:0.86s"><rect x="14" y="147" width="972" height="25" rx="4" fill="#f85149" fill-opacity="0.12"/>
+<rect x="14" y="147" width="3" height="25" fill="#f85149" fill-opacity=".9"/>
+<text x="30" y="165" font-size="12" fill="#4a5163">2</text>
+<text x="92" y="165" font-size="15" fill="#ffa198" font-weight="700">-</text><text x="116 125 134 143 152 161 170 179 188 206 215 224 233 242 251 260 278 287 296 305 323 332 341 359 368 377 386 404 413 422 431 449 458 467 476 485 503 512 521 530 539 548 566 575 584 593" y="165" font-size="15" fill="#ffa198" opacity=".85">followingghosts,eggsandbotsthatneverfollowback</text></g><g class="row" style="animation-delay:1.08s"><rect x="14" y="174" width="972" height="25" rx="4" fill="#f85149" fill-opacity="0.12"/>
+<rect x="14" y="174" width="3" height="25" fill="#f85149" fill-opacity=".9"/>
+<text x="30" y="192" font-size="12" fill="#4a5163">3</text>
+<text x="92" y="192" font-size="15" fill="#ffa198" font-weight="700">-</text><text x="116 125 134 143 152 161 179 188 197 215 224 233 242 251 260 269 278 287 305 314 332 341 350 359 368 377 386 395 404 422 431 440 449 467 476 494 503 512 521" y="192" font-size="15" fill="#ffa198" opacity=".85">payingforshoutoutstoaudiencesmadeofbots</text></g><g class="row" style="animation-delay:1.3s"><rect x="14" y="201" width="972" height="25" rx="4" fill="#f85149" fill-opacity="0.12"/>
+<rect x="14" y="201" width="3" height="25" fill="#f85149" fill-opacity=".9"/>
+<text x="30" y="219" font-size="12" fill="#4a5163">4</text>
+<text x="92" y="219" font-size="15" fill="#ffa198" font-weight="700">-</text><text x="116 125 134 143 152 161 170 188 197 206 224 233 242 251 269 278 287 296 305 323 332 341 359 368 377 386 404 413 422 431 440 449 458 476 485 494 503 512 521" y="219" font-size="15" fill="#ffa198" opacity=".85">findingthecoinafterthecultalreadyformed</text></g><g class="row" style="animation-delay:1.52s"><rect x="14" y="228" width="972" height="25" rx="4" fill="#f85149" fill-opacity="0.12"/>
+<rect x="14" y="228" width="3" height="25" fill="#f85149" fill-opacity=".9"/>
+<text x="30" y="246" font-size="12" fill="#4a5163">5</text>
+<text x="92" y="246" font-size="15" fill="#ffa198" font-weight="700">-</text><text x="116 125 134 152 161 170 179 188 197 206 224 233 242 251 260 269 278 296 305 314 323 332 341 350 359 377 386 395 404 422 431 440 449 458 476 485 494 503" y="246" font-size="15" fill="#ffa198" opacity=".85">oldrepliesquietlydraggingyourreachdown</text></g><g class="row" style="animation-delay:1.74s"><rect x="14" y="255" width="972" height="25" rx="4" fill="#2ea043" fill-opacity="0.14"/>
+<rect x="14" y="255" width="3" height="25" fill="#2ea043" fill-opacity=".9"/>
+<text x="60" y="273" font-size="12" fill="#4a5163">1</text>
+<text x="92" y="273" font-size="15" fill="#7ee787" font-weight="700">+</text><text x="116 125 134 143 152 161" y="273" font-size="15" fill="#7AA8FF" font-weight="700">Aurora</text><text x="197 206 215 224 233 242 251 269 278 296 305 314 323 341 350 359 377 386 395 404 413 422 440 449 467 476 485 494 503 512 521 530 539" y="273" font-size="15" fill="#7ee787">repliesinyourownvoice,onautopilot</text></g><g class="row" style="animation-delay:1.96s"><rect x="14" y="282" width="972" height="25" rx="4" fill="#2ea043" fill-opacity="0.14"/>
+<rect x="14" y="282" width="3" height="25" fill="#2ea043" fill-opacity=".9"/>
+<text x="60" y="300" font-size="12" fill="#4a5163">2</text>
+<text x="92" y="300" font-size="15" fill="#7ee787" font-weight="700">+</text><text x="116 125 134 143" y="300" font-size="15" fill="#FF3347" font-weight="700">Snip</text><text x="197 206 215 224 233 242 251 260 269 287 296 305 323 332 341 350 368 377 386 395 404 413 422 440 449 458 467 476 485 494 512 521 530 548 557 566 575 584" y="300" font-size="15" fill="#7ee787">unfollowsthedeadweight,removesthefakes</text></g><g class="row" style="animation-delay:2.18s"><rect x="14" y="309" width="972" height="25" rx="4" fill="#2ea043" fill-opacity="0.14"/>
+<rect x="14" y="309" width="3" height="25" fill="#2ea043" fill-opacity=".9"/>
+<text x="60" y="327" font-size="12" fill="#4a5163">3</text>
+<text x="92" y="327" font-size="15" fill="#7ee787" font-weight="700">+</text><text x="116 125 134 143 152" y="327" font-size="15" fill="#9B7CFF" font-weight="700">Sniff</text><text x="197 206 215 224 233 242 260 269 278 287 296 314 323 332 341 350 359 368 386 395 404 413 422 431 449 458 467 485 494 503 521 530" y="327" font-size="15" fill="#7ee787">scoreseveryaccountbeforeyoupayit</text></g><g class="row" style="animation-delay:2.4s"><rect x="14" y="336" width="972" height="25" rx="4" fill="#2ea043" fill-opacity="0.14"/>
+<rect x="14" y="336" width="3" height="25" fill="#2ea043" fill-opacity=".9"/>
+<text x="60" y="354" font-size="12" fill="#4a5163">4</text>
+<text x="92" y="354" font-size="15" fill="#7ee787" font-weight="700">+</text><text x="116 125 134 143 152" y="354" font-size="15" fill="#FFC233" font-weight="700">Flock</text><text x="197 206 215 224 233 251 260 269 278 287 296 314 323 332 341 350 368 377 386 395 404 413 431 440 449 458 476 485 494 503 512" y="354" font-size="15" fill="#7ee787">spotscryptocultsbeforetheytrend</text></g><g class="row" style="animation-delay:2.62s"><rect x="14" y="363" width="972" height="25" rx="4" fill="#2ea043" fill-opacity="0.14"/>
+<rect x="14" y="363" width="3" height="25" fill="#2ea043" fill-opacity=".9"/>
+<text x="60" y="381" font-size="12" fill="#4a5163">5</text>
+<text x="92" y="381" font-size="15" fill="#7ee787" font-weight="700">+</text><text x="116 125 134 143" y="381" font-size="15" fill="#FF6A26" font-weight="700">Pyre</text><text x="197 206 215 224 233 251 260 269 287 296 305 314 323 332 341 359 368 377 386 395 404 413 431 440 449 458 476 485 494 503 512" y="381" font-size="15" fill="#7ee787">burnsthereplieskillingyourreach</text></g><g class="row" style="animation-delay:2.84s"><text x="28 44.8 53.2 61.6 70 86.8 95.2 103.6 112 120.4 128.8 137.2 145.6" y="410" font-size="14" fill="#e8ecf3">5appschanged,</text><text x="162.4 179.2 187.6 196 204.4 212.8 221.2 229.6 238 246.4 254.8 263.2 271.6 280 288.4" y="410" font-size="14" fill="#7ee787">5insertions(+),</text><text x="305.2 322 330.4 338.8 347.2 355.6 364 372.4 380.8 389.2 397.6 406 414.4" y="410" font-size="14" fill="#ffa198">5deletions(-)</text>
+<rect class="cur" x="431.2" y="397" width="8" height="16" fill="#7FFBD9"/></g>
+</g>
+<rect x=".5" y=".5" width="999" height="438" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+</svg>

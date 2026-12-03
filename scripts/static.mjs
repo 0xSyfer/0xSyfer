@@ -3,7 +3,7 @@
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { C, esc, f, rng, mono, art, windows, svgDoc, windowChrome, frameBorder } from './lib.mjs';
+import { C, APPS, SITE, esc, f, rng, mono, art, windows, svgDoc, windowChrome, frameBorder, icon } from './lib.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'assets');
@@ -290,7 +290,7 @@ ${clips}`;
   <line x1="0" y1="${sbY}" x2="${W}" y2="${sbY}" stroke="${C.line}"/>
   <path d="M0 ${sbY}H106L118 ${sbY + 18}L106 ${sbY + 36}H0Z" fill="${th.accent}"/>
   ${mono(20, sbY + 23, 'SYFER', { size: 14, cw: 9.6, attrs: `fill="#06070b" font-weight="700"` })}
-  ${mono(134, sbY + 22, '0:apps*  1:cat  2:live', { size: 13, attrs: `fill="${C.muted}"` })}
+  ${mono(134, sbY + 22, '0:apps*  1:fusion  2:live', { size: 13, attrs: `fill="${C.muted}"` })}
   <g>${[['|', 0], ['/', 1], ['-', 2], ['\\', 3]].map(([c, i]) => `<g opacity="${i === 0 ? 1 : 0}">${mono(352, sbY + 22, c, { size: 13, attrs: `fill="${th.accent}"` })}${windows([[i * 0.15, i * 0.15 + 0.15]], 0.6)}</g>`).join('')}</g>
   ${mono(368, sbY + 22, 'shipping', { size: 13, attrs: `fill="${th.accent}"` })}
   ${appsBar}
@@ -455,7 +455,6 @@ ${frameBorder(W, H)}`;
   return svgDoc(W, H, body, { title: 'An ASCII cat walks in, meows, naps and walks off', style, defs });
 }
 
-write('cat.svg', cat());
 
 /* ------------------------------------------------------------------ */
 /* SECTION HEADERS                                                     */
@@ -495,8 +494,6 @@ ${frameBorder(W, H, 14)}`;
 
 write('h-apps.svg', header('~/apps', 'ls --shipped', '5 chrome extensions for X', C.mint, C.blue));
 write('h-live.svg', header('~/live', 'status --watch', 'rebuilt by GitHub Actions', C.green, C.mint));
-write('h-stack.svg', header('~/stack', 'cat stack.json', 'what the apps are made of', C.violet, C.blue));
-write('h-more.svg', header('~/archive', 'ls --older', 'sites, games, experiments', '#FFC233', '#FF6A26'));
 
 /* ------------------------------------------------------------------ */
 /* FOOTER                                                              */
@@ -557,3 +554,6 @@ const THEMES = {
 const HERO_THEME = 'chat';
 write('hero.svg', hero(THEMES[HERO_THEME]));
 if (process.argv.includes('--variants')) for (const k of Object.keys(THEMES)) write(`hero-${k}.svg`, hero(THEMES[k]));
+
+// Sales-funnel blocks (pitch, buttons, diff, Fusion, steps, launch)
+await import('./funnel.mjs');

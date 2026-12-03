@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="266" height="72" viewBox="0 0 266 72" role="img" aria-label="Read the source on GitHub">
+<title>Read the source on GitHub</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+
+.shine{animation:shine 3.8s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(-90px) skewX(-18deg)}50%,100%{transform:translateX(306px) skewX(-18deg)}}
+.halo{animation:halo 2.6s ease-in-out infinite}
+@keyframes halo{0%,100%{opacity:.35}50%{opacity:.85}}
+.arrow{animation:arrow 1.2s ease-in-out infinite}
+@keyframes arrow{50%{transform:translateX(4px)}}
+
+</style>
+<defs><linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe6f2"/></linearGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="pc"><rect x="8" y="8" width="249.6" height="56" rx="28"/></clipPath>
+<filter id="hb" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="5"/></filter></defs>
+
+<rect x="8" y="8" width="249.6" height="56" rx="28" fill="#0b0d13" stroke="#7FFBD9" stroke-opacity="0.45" stroke-width="1.4"/>
+<g clip-path="url(#pc)"><rect class="shine" x="0" y="8" width="70" height="56" fill="url(#sh)"/></g>
+<path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" fill="#7FFBD9" transform="translate(38 26) scale(1.25)"/><text x="68" y="42.8" font-size="19" font-weight="800" class="sans" fill="#7FFBD9" letter-spacing="-.2">Read the source</text>
+</svg>

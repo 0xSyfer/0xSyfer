@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="How it works: 1 install the extension, 2 open x.com, 3 grow">
+<title>How it works: 1 install the extension, 2 open x.com, 3 grow</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+
+.spin{animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.flow{animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-12}}
+
+</style>
+<defs><clipPath id="frame"><rect width="1000" height="250" rx="18"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="250" rx="18" fill="#06070b"/>
+<rect width="1000" height="38" fill="#0c0e14"/>
+<line x1="0" y1="38" x2="1000" y2="38" stroke="#1b1f2b"/>
+<circle cx="22" cy="19" r="6" fill="#ff5f57"/><circle cx="42" cy="19" r="6" fill="#febc2e"/><circle cx="62" cy="19" r="6" fill="#28c840"/>
+<text x="410.3 418.1 425.9 433.7 441.5 449.3 457.1 464.9 472.7 488.3 496.1 503.9 511.7 519.5 527.3 535.1 542.9 550.7 558.5 566.3 574.1 581.9" y="23.5" font-size="13" fill="#8a93a6">workflow:grow-on-x.yml</text>
+<rect x="24" y="70" width="282" height="128" rx="14" fill="#0b0d13" stroke="#ffffff" stroke-opacity=".08"/>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.04000;0.94000;1.00000" values="1;0;1;0"/><circle cx="50" cy="100" r="9" fill="none" stroke="#4a5163" stroke-width="2"/></g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.04000;0.20000" values="0;1;0"/><circle cx="50" cy="100" r="9" fill="none" stroke="#d29922" stroke-opacity=".3" stroke-width="2"/><path d="M50 91a9 9 0 0 1 9 9" fill="none" stroke="#d29922" stroke-width="2.4" stroke-linecap="round" class="spin" style="transform-origin:50px 100px"/></g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.20000;0.94000" values="0;1;0"/><circle cx="50" cy="100" r="10" fill="#2ea043"/><path d="M45.5 100l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="70 77.4 84.8 92.2 107" y="96" font-size="11" fill="#4a5163" letter-spacing="1">STEP1</text>
+<text x="70" y="114" font-size="19" font-weight="800" class="sans" fill="#ffffff">Install</text>
+<text x="50" y="150" font-size="14" class="sans" fill="#8a93a6">Add the extension to Chrome.</text><text x="50" y="170" font-size="14" class="sans" fill="#8a93a6">It takes about a minute.</text><line x1="306" y1="134" x2="359" y2="134" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/>
+<line x1="306" y1="134" x2="359" y2="134" stroke="#7FFBD9" stroke-width="2" stroke-dasharray="5 7" class="flow"/>
+<circle cx="306" cy="134" r="4" fill="#7FFBD9"/><circle cx="359" cy="134" r="4" fill="#7FFBD9"/><rect x="359" y="70" width="282" height="128" rx="14" fill="#0b0d13" stroke="#ffffff" stroke-opacity=".08"/>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.20000;0.94000;1.00000" values="1;0;1;0"/><circle cx="385" cy="100" r="9" fill="none" stroke="#4a5163" stroke-width="2"/></g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.20000;0.36000" values="0;1;0"/><circle cx="385" cy="100" r="9" fill="none" stroke="#d29922" stroke-opacity=".3" stroke-width="2"/><path d="M385 91a9 9 0 0 1 9 9" fill="none" stroke="#d29922" stroke-width="2.4" stroke-linecap="round" class="spin" style="transform-origin:385px 100px"/></g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.36000;0.94000" values="0;1;0"/><circle cx="385" cy="100" r="10" fill="#2ea043"/><path d="M380.5 100l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="405 412.4 419.8 427.2 442" y="96" font-size="11" fill="#4a5163" letter-spacing="1">STEP2</text>
+<text x="405" y="114" font-size="19" font-weight="800" class="sans" fill="#ffffff">Open x.com</text>
+<text x="385" y="150" font-size="14" class="sans" fill="#8a93a6">Each app shows up right inside X.</text><text x="385" y="170" font-size="14" class="sans" fill="#8a93a6">No new tab, no X password.</text><line x1="641" y1="134" x2="694" y2="134" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/>
+<line x1="641" y1="134" x2="694" y2="134" stroke="#7FFBD9" stroke-width="2" stroke-dasharray="5 7" class="flow"/>
+<circle cx="641" cy="134" r="4" fill="#7FFBD9"/><circle cx="694" cy="134" r="4" fill="#7FFBD9"/><rect x="694" y="70" width="282" height="128" rx="14" fill="#0b0d13" stroke="#ffffff" stroke-opacity=".08"/>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.36000;0.94000;1.00000" values="1;0;1;0"/><circle cx="720" cy="100" r="9" fill="none" stroke="#4a5163" stroke-width="2"/></g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.36000;0.52000" values="0;1;0"/><circle cx="720" cy="100" r="9" fill="none" stroke="#d29922" stroke-opacity=".3" stroke-width="2"/><path d="M720 91a9 9 0 0 1 9 9" fill="none" stroke="#d29922" stroke-width="2.4" stroke-linecap="round" class="spin" style="transform-origin:720px 100px"/></g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.52000;0.94000" values="0;1;0"/><circle cx="720" cy="100" r="10" fill="#2ea043"/><path d="M715.5 100l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="740 747.4 754.8 762.2 777" y="96" font-size="11" fill="#4a5163" letter-spacing="1">STEP3</text>
+<text x="740" y="114" font-size="19" font-weight="800" class="sans" fill="#ffffff">Grow</text>
+<text x="720" y="150" font-size="14" class="sans" fill="#8a93a6">It replies, cleans, scores and</text><text x="720" y="170" font-size="14" class="sans" fill="#8a93a6">scans while you live your life.</text>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10s" repeatCount="indefinite" keyTimes="0.00000;0.52000;0.94000" values="0;1;0"/><text x="754 768.8 776.2 783.6 798.4 805.8 813.2 820.6 828 835.4 850.2 857.6 865 872.4 879.8 887.2 902 916.8 931.6 939 946.4 953.8 961.2" y="232" font-size="12" fill="#7ee787">✓allcheckspassed·3steps</text></g>
+<text x="24 31.4 38.8 53.6 61 68.4 75.8 90.6 105.4 112.8 120.2 127.6 135 142.4 149.8 164.6 172 179.4 186.8 194.2 201.6 209 216.4 223.8 231.2 238.6 246 253.4 260.8" y="232" font-size="12" fill="#4a5163">on:push·branch:your-x-account</text>
+</g>
+<rect x=".5" y=".5" width="999" height="249" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+</svg>

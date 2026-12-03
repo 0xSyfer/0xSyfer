@@ -19,12 +19,25 @@ export const C = {
   pink: '#FF6FB5',
 };
 
+export const SITE = 'https://syfer.fun';
+
+// Copy comes from the syfer.fun sales pages (syfer-pay/catalog.json). Keep them in sync.
 export const APPS = [
-  { key: 'aurora', repo: 'Aurora', accent: '#7AA8FF', accent2: '#D98BFF', manifest: 'manifest.json', tag: 'X agent' },
-  { key: 'snip', repo: 'Snip', accent: '#FF3347', accent2: '#FF7A7F', manifest: 'manifest.json', tag: 'unfollow cleaner' },
-  { key: 'sniff', repo: 'Sniff', accent: '#9B7CFF', accent2: '#D9A066', manifest: 'manifest.json', tag: 'truth score' },
-  { key: 'flock', repo: 'Flock', accent: '#FFC233', accent2: '#FFE27A', manifest: 'manifest.json', tag: 'cult radar' },
-  { key: 'pyre', repo: 'Pyre', accent: '#FF6A26', accent2: '#FFC94A', manifest: 'extension/manifest.json', tag: 'reply cleanup' },
+  { key: 'aurora', repo: 'Aurora', accent: '#7AA8FF', accent2: '#D98BFF', manifest: 'manifest.json', tag: 'X agent',
+    tagline: 'Your X agent that replies like you.',
+    bullets: ['Replies in your own voice, never "Great insight!"', 'Likes, follows and reposts on autopilot', 'Your own AI key: about $0.40 per 1,000 replies'] },
+  { key: 'snip', repo: 'Snip', accent: '#FF3347', accent2: '#FF7A7F', manifest: 'manifest.json', tag: 'unfollow cleaner',
+    tagline: 'Unfollow the dead weight. Remove the fakes.',
+    bullets: ['Non-followers, ghosts and eggs in one scan', 'Fake followers removed, with the proof', 'See who unfollowed you'] },
+  { key: 'sniff', repo: 'Sniff', accent: '#9B7CFF', accent2: '#D9A066', manifest: 'manifest.json', tag: 'truth score',
+    tagline: 'A truth score on every X account.',
+    bullets: ['A 1 to 100 score on every profile picture', 'Real audience vs fake followers', 'Fair price per post: book or don\'t'] },
+  { key: 'flock', repo: 'Flock', accent: '#FFC233', accent2: '#FFE27A', manifest: 'manifest.json', tag: 'cult radar',
+    tagline: 'Spot crypto cults before they trend.',
+    bullets: ['Live radar of the tickers X talks about', '$ pills next to every name', 'Alerts when a cult starts forming'] },
+  { key: 'pyre', repo: 'Pyre', accent: '#FF6A26', accent2: '#FFC94A', manifest: 'extension/manifest.json', tag: 'reply cleanup',
+    tagline: 'Burn the replies killing your reach.',
+    bullets: ['Drop your X archive, get the diagnosis', 'A model trained on your replies finds the noise', 'Deletes it for you, by hand or on autopilot'] },
 ];
 
 export const esc = (s) =>
