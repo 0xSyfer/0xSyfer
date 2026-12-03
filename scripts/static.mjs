@@ -80,12 +80,12 @@ function typingTimeline(phrases, { type = 0.055, hold = 2.2, del = 0.022, gap = 
   return { segs, T: +t.toFixed(3), type, del };
 }
 
-function hero() {
-  const W = 1000, H = 390;
+function hero(th) {
+  const W = 1000, H = th.H || 390;
   const R = rng(7);
-  const cw = 14.6, ch = 29;
+  const cw = 14.6, ch = th.ch || 29;
   const L = logo(0, 0, cw, ch);
-  const lx = (W - L.w) / 2, ly = 66;
+  const lx = (W - L.w) / 2, ly = th.ly || 66;
 
   // background stars
   let stars = '';
@@ -96,7 +96,7 @@ function hero() {
 
   // typing line
   const size = 21, tcw = 12.6;
-  const px = 150, py = 300;
+  const px = th.px || 150, py = th.py || 300;
   const prompt = 'syfer@x ~ %';
   const tx = px + (prompt.length + 1) * tcw;
   const tl = typingTimeline(PHRASES);
@@ -133,8 +133,69 @@ function hero() {
     ax -= 14;
   }
 
+  // logo fill
+  const stops = th.logo.stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('');
+  const logoGrad = th.logo.dir === 'h'
+    ? `<linearGradient id="lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="640" y2="0" spreadMethod="repeat">${stops}<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="640 0" dur="9s" repeatCount="indefinite"/></linearGradient>`
+    : `<linearGradient id="lg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="${f(L.h)}">${stops}</linearGradient>`;
+
+  // matrix rain: falling columns of ASCII glyphs
+  let rain = '';
+  if (th.extra === 'rain') {
+    const G = '01$#@%&*+=<>/|{}[]SYFERX';
+    for (let x = 8; x < W; x += 19) {
+      const n = 8 + Math.floor(R() * 14);
+      const chars = Array.from({ length: n }, () => G[Math.floor(R() * G.length)]).join('');
+      const ys = Array.from({ length: n }, (_, k) => f(k * 17)).join(' ');
+      const xs = Array.from({ length: n }, () => f(x)).join(' ');
+      rain += `<text class="drop" style="animation-duration:${f(3.5 + R() * 5)}s;animation-delay:-${f(R() * 8)}s" x="${xs}" y="${ys}" font-size="14" fill="url(#rainG)" opacity="${f(0.25 + R() * 0.45)}">${esc(chars)}</text>`;
+    }
+  }
+
+  // embers rising from the bottom
+  let embers = '';
+  if (th.extra === 'embers') {
+    for (let i = 0; i < 46; i++) {
+      const x = R() * W, r = 0.8 + R() * 2.2;
+      const col = ['#FF3347', '#FF6A26', '#FFC233', '#FFE27A'][Math.floor(R() * 4)];
+      embers += `<circle class="emb${R() > 0.5 ? ' l' : ''}" cx="${f(x)}" cy="${H + 6}" r="${f(r)}" fill="${col}" style="animation-duration:${f(3.5 + R() * 4.5)}s;animation-delay:-${f(R() * 8)}s"/>`;
+    }
+  }
+
+  // night sky of ASCII stars and a crescent moon (cat theme)
+  let asciiSky = '', moon = '';
+  if (th.night) {
+    for (let i = 0; i < 60; i++) {
+      const chs = ['.', '.', '.', '*', '+', "'"][Math.floor(R() * 6)];
+      asciiSky += `<g class="tw" style="animation-delay:-${f(R() * 5)}s;animation-duration:${f(2.5 + R() * 4)}s">${mono(R() * W, 50 + R() * (H - 110), chs, { size: 13, attrs: 'fill="#c9d1e0"' })}</g>`;
+    }
+    moon = `<mask id="moonM"><circle cx="905" cy="92" r="25" fill="#fff"/><circle cx="916" cy="85" r="23" fill="#000"/></mask><circle cx="905" cy="92" r="46" fill="#f4ecd0" opacity=".05"/><circle cx="905" cy="92" r="25" fill="#f4ecd0" opacity=".92" mask="url(#moonM)"/>`;
+  }
+
+  // an ASCII cat perched on the R, watching the prompt
+  let perched = '';
+  if (th.cat) {
+    const csz = 13, ccw = 7.8, clh = 14.5, T = 14;
+    const catW = 17 * ccw;
+    const cx0 = lx + 36.25 * cw - catW / 2;
+    const top = ly - 5 - 6 * clh;
+    const wins = { blink: [[1.8, 1.95], [6.1, 6.25], [11, 11.15]], left: [[3, 5.6]], right: [[8, 9.4]], happy: [[12.2, 13.2]] };
+    const cuts = Object.values(wins).flat().sort((a, b) => a[0] - b[0]);
+    const open = [];
+    let t = 0;
+    for (const [a, b] of cuts) { if (a > t) open.push([t, a]); t = Math.max(t, b); }
+    if (t < T) open.push([t, T]);
+    const g = (lines, x = 0, y = 0) => art(x, y, lines, { size: csz, cw: ccw, lh: clh, attrs: `fill="${th.text}"` });
+    let heads = `<g opacity="0">${g(HEAD.open)}${windows(open, T)}</g>`;
+    for (const k of Object.keys(wins)) heads += `<g opacity="0">${g(HEAD[k])}${windows(wins[k], T)}</g>`;
+    const tw = [[], []];
+    { let i = 0; for (let u = 0; u < T - 1e-6; u += 0.55, i++) tw[i % 2].push([u, Math.min(T, u + 0.55)]); }
+    const tail = TAIL.map((tf, i) => `<g opacity="0">${g(tf, 16 * ccw, 2 * clh)}${windows(tw[i], T)}</g>`).join('');
+    perched = `<g class="catin"><g transform="translate(${f(cx0)} ${f(top)})" filter="url(#phos)">${tail}${heads}${g(BODY, 0, 3 * clh)}${g(SIT, 0, 5 * clh)}</g></g>`;
+  }
+
   const style = `
-.tw{fill:#fff;animation:tw 4s ease-in-out infinite}
+.tw{fill:${th.star};animation:tw 4s ease-in-out infinite}
 .t1{animation-duration:3.1s}.t2{animation-duration:5.3s}.t3{animation-duration:2.6s}.t4{animation-duration:6.2s}
 @keyframes tw{0%,100%{opacity:.08}50%{opacity:.8}}
 .blob{filter:url(#blur);mix-blend-mode:screen}
@@ -155,7 +216,15 @@ function hero() {
 @keyframes g2{0%{opacity:0}90%{opacity:.85;transform:translate(5px,-1px)}91%{transform:translate(-4px,2px)}92%{transform:translate(3px,1px)}93%{opacity:0;transform:none}}
 .jit{animation:jit 9s steps(1) infinite;animation-delay:3.4s}
 @keyframes jit{0%{transform:none}90%{transform:translateX(2px)}91%{transform:translateX(-2px)}92%{transform:translateX(1px)}93%{transform:none}}
-.typed{fill:${C.text}}
+.typed{fill:${th.text}}
+.catin{animation:catin .7s ease-out 1.5s both}
+@keyframes catin{from{opacity:0;transform:translateY(-8px)}}
+.drop{animation:drop 5s linear infinite}
+@keyframes drop{from{transform:translateY(-360px)}to{transform:translateY(${H + 40}px)}}
+.emb{animation:emb 5s linear infinite}
+@keyframes emb{0%{transform:translate(0,0);opacity:0}12%{opacity:1}100%{transform:translate(30px,-${H}px);opacity:0}}
+.emb.l{animation-name:embl}
+@keyframes embl{0%{transform:translate(0,0);opacity:0}12%{opacity:1}100%{transform:translate(-40px,-${H}px);opacity:0}}
 .cur{animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
@@ -166,13 +235,13 @@ function hero() {
   const defs = `
 <clipPath id="frame"><rect width="${W}" height="${H}" rx="20"/></clipPath>
 <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="55"/></filter>
-<filter id="glow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<linearGradient id="lg" gradientUnits="userSpaceOnUse" x1="${f(lx)}" y1="0" x2="${f(lx + 640)}" y2="0" spreadMethod="repeat">
-  <stop offset="0" stop-color="${C.mint}"/><stop offset=".33" stop-color="${C.blue}"/><stop offset=".66" stop-color="${C.violet}"/><stop offset="1" stop-color="${C.mint}"/>
-  <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="640 0" dur="9s" repeatCount="indefinite"/>
-</linearGradient>
+<filter id="glow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="${th.glowDev}" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+${logoGrad}
 <linearGradient id="shineG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.mint}" stop-opacity="0"/><stop offset=".85" stop-color="${C.mint}" stop-opacity=".07"/><stop offset="1" stop-color="${C.mint}" stop-opacity="0"/></linearGradient>
+<linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${th.accent}" stop-opacity="0"/><stop offset=".85" stop-color="${th.accent}" stop-opacity=".07"/><stop offset="1" stop-color="${th.accent}" stop-opacity="0"/></linearGradient>
+<linearGradient id="rainG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${th.accent}" stop-opacity="0"/><stop offset=".8" stop-color="${th.accent}"/><stop offset="1" stop-color="#eafff2"/></linearGradient>
+<filter id="phos" x="-10%" y="-20%" width="120%" height="140%"><feGaussianBlur stdDeviation="3.2" result="b"/><feColorMatrix in="b" type="matrix" values="0 0 0 0 .5  0 0 0 0 .98  0 0 0 0 .85  0 0 0 .6 0" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<radialGradient id="night" cx="50%" cy="100%" r="70%"><stop offset="0" stop-color="${C.blue}" stop-opacity=".2"/><stop offset="1" stop-color="${C.blue}" stop-opacity="0"/></radialGradient>
 <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" fill-opacity=".05"/></pattern>
 <pattern id="crt" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".22"/></pattern>
 <g id="blocks">${L.rects}</g>
@@ -182,45 +251,48 @@ ${clips}`;
 
   const body = `
 <g clip-path="url(#frame)">
-  <rect width="${W}" height="${H}" fill="${C.bg}"/>
-  <circle class="blob b1" cx="170" cy="110" r="170" fill="${C.green}" opacity=".30"/>
-  <circle class="blob b2" cx="760" cy="300" r="210" fill="${C.blue}" opacity=".30"/>
-  <circle class="blob b3" cx="880" cy="70" r="160" fill="${C.violet}" opacity=".30"/>
+  <rect width="${W}" height="${H}" fill="${th.bg}"/>
+  <circle class="blob b1" cx="170" cy="110" r="170" fill="${th.blobs[0][0]}" opacity="${th.blobs[0][1]}"/>
+  <circle class="blob b2" cx="760" cy="300" r="210" fill="${th.blobs[1][0]}" opacity="${th.blobs[1][1]}"/>
+  <circle class="blob b3" cx="880" cy="70" r="160" fill="${th.blobs[2][0]}" opacity="${th.blobs[2][1]}"/>
   <rect width="${W}" height="${H}" fill="url(#dots)"/>
-  <g>${stars}</g>
+  ${th.night ? `<rect width="${W}" height="${H}" fill="url(#night)"/>` : ''}
+  ${th.extra === 'rain' ? rain : th.extra === 'embers' ? embers : th.night ? asciiSky : `<g>${stars}</g>`}
+  ${th.night ? moon : ''}
   <rect class="scan" x="0" y="0" width="${W}" height="110" fill="url(#scanG)"/>
 
-  ${windowChrome(W, H, 'syfer — ~/x-tools — zsh — 120×36', { r: 20 }).replace(/<rect width="1000" height="390"[^>]*\/>/, '').replace('fill="#0c0e14"', 'fill="#0a0c12" fill-opacity=".72"')}
+  ${windowChrome(W, H, 'syfer — ~/x-tools — zsh — 120×36', { r: 20 }).replace(new RegExp(`<rect width="${W}" height="${H}"[^>]*/>`), '').replace('fill="#0c0e14"', 'fill="#0a0c12" fill-opacity=".72"')}
 
   <g mask="url(#reveal)">
     <g transform="translate(${f(lx)} ${ly})"><g class="jit">
-      <path d="${L.lines}" fill="none" stroke="#6d6a9c" stroke-width="1.3" stroke-opacity=".9"/>
+      <path d="${L.lines}" fill="none" stroke="${th.shadow}" stroke-width="1.3" stroke-opacity=".9"/>
     </g></g>
     <g transform="translate(${f(lx)} ${ly})">
-      <use href="#blocks" fill="url(#lg)" filter="url(#glow)" class="jit"/>
-      <use href="#blocks" fill="#00F0FF" class="g1"/>
-      <use href="#blocks" fill="#FF2E88" class="g2"/>
+      <use href="#blocks" fill="url(#lg)" filter="url(#${th.phos ? 'phos' : 'glow'})" class="jit"/>
+      <use href="#blocks" fill="${th.glitch[0]}" class="g1"/>
+      <use href="#blocks" fill="${th.glitch[1]}" class="g2"/>
       <g mask="url(#logoMask)"><rect class="shine" x="0" y="-20" width="130" height="${L.h + 40}" fill="url(#shineG)"/></g>
     </g>
   </g>
-  <rect x="${f(lx - 30)}" y="${ly - 14}" width="3" height="${L.h + 28}" fill="${C.mint}" filter="url(#glow)" opacity="0">
+  ${perched}
+  <rect x="${f(lx - 30)}" y="${ly - 14}" width="3" height="${L.h + 28}" fill="${th.accent}" filter="url(#glow)" opacity="0">
     <animate attributeName="x" from="${f(lx - 30)}" to="${f(lx + L.w + 30)}" dur="1.5s" begin="0.15s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".25 .8 .25 1"/>
     <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.85;1" dur="1.6s" begin="0.1s" fill="freeze"/>
   </rect>
 
-  ${mono(px, py, prompt, { size, cw: tcw, attrs: `fill="${C.green}"` })}
+  ${mono(px, py, prompt, { size, cw: tcw, attrs: `fill="${th.accent}"` })}
   ${typed}
-  <rect class="cur" y="${py - 18}" width="${f(tcw - 1)}" height="23" fill="${C.mint}" x="${f(tx)}"><animate attributeName="x" calcMode="discrete" dur="${tl.T}s" repeatCount="indefinite" keyTimes="${cT.join(';')}" values="${cV.join(';')}"/></rect>
+  <rect class="cur" y="${py - 18}" width="${f(tcw - 1)}" height="23" fill="${th.accent}" x="${f(tx)}"><animate attributeName="x" calcMode="discrete" dur="${tl.T}s" repeatCount="indefinite" keyTimes="${cT.join(';')}" values="${cV.join(';')}"/></rect>
 
   <rect width="${W}" height="${H}" fill="url(#crt)" opacity=".5"/>
 
   <rect x="0" y="${sbY}" width="${W}" height="36" fill="#0a0c12" fill-opacity=".85"/>
   <line x1="0" y1="${sbY}" x2="${W}" y2="${sbY}" stroke="${C.line}"/>
-  <path d="M0 ${sbY}H106L118 ${sbY + 18}L106 ${sbY + 36}H0Z" fill="${C.mint}"/>
+  <path d="M0 ${sbY}H106L118 ${sbY + 18}L106 ${sbY + 36}H0Z" fill="${th.accent}"/>
   ${mono(20, sbY + 23, 'SYFER', { size: 14, cw: 9.6, attrs: `fill="#06070b" font-weight="700"` })}
   ${mono(134, sbY + 22, '0:apps*  1:cat  2:live', { size: 13, attrs: `fill="${C.muted}"` })}
-  <g>${[['|', 0], ['/', 1], ['-', 2], ['\\', 3]].map(([c, i]) => `<g opacity="${i === 0 ? 1 : 0}">${mono(352, sbY + 22, c, { size: 13, attrs: `fill="${C.green}"` })}${windows([[i * 0.15, i * 0.15 + 0.15]], 0.6)}</g>`).join('')}</g>
-  ${mono(368, sbY + 22, 'shipping', { size: 13, attrs: `fill="${C.green}"` })}
+  <g>${[['|', 0], ['/', 1], ['-', 2], ['\\', 3]].map(([c, i]) => `<g opacity="${i === 0 ? 1 : 0}">${mono(352, sbY + 22, c, { size: 13, attrs: `fill="${th.accent}"` })}${windows([[i * 0.15, i * 0.15 + 0.15]], 0.6)}</g>`).join('')}</g>
+  ${mono(368, sbY + 22, 'shipping', { size: 13, attrs: `fill="${th.accent}"` })}
   ${appsBar}
 </g>
 ${frameBorder(W, H, 20)}`;
@@ -228,7 +300,7 @@ ${frameBorder(W, H, 20)}`;
   return svgDoc(W, H, body, { title: 'Syfer: I build tools for X', style, defs });
 }
 
-write('hero.svg', hero());
+
 
 /* ------------------------------------------------------------------ */
 /* ASCII CAT                                                           */
@@ -342,7 +414,7 @@ function cat() {
     const ch = ['.', '.', '.', '*', '+', "'"][Math.floor(R() * 6)];
     sky += `<g class="tw" style="animation-delay:-${f(R() * 5)}s;animation-duration:${f(2.5 + R() * 4)}s">${mono(R() * W, 70 + R() * 120, ch, { size: 13, attrs: `fill="#c9d1e0"` })}</g>`;
   }
-  const moon = `<g transform="translate(880 92)"><circle r="26" fill="#f4ecd0" opacity=".92"/><circle cx="11" cy="-7" r="24" fill="${C.bg}"/><circle r="46" fill="#f4ecd0" opacity=".06"/></g>`;
+  const moon = `<mask id="moonM"><circle cx="880" cy="92" r="26" fill="#fff"/><circle cx="891" cy="85" r="24" fill="#000"/></mask><circle cx="880" cy="92" r="46" fill="#f4ecd0" opacity=".05"/><circle cx="880" cy="92" r="26" fill="#f4ecd0" opacity=".92" mask="url(#moonM)"/>`;
 
   // ground: a dotted floor and a few tufts
   let ground = `<line x1="24" y1="${floorY + 2}" x2="${W - 24}" y2="${floorY + 2}" stroke="#2a3142" stroke-dasharray="2 6"/>`;
@@ -468,3 +540,20 @@ ${frameBorder(W, H)}`;
 }
 
 write('footer.svg', footer());
+
+/* ------------------------------------------------------------------ */
+/* HERO OUTPUT (last: the hero borrows the cat glyphs)                 */
+/* ------------------------------------------------------------------ */
+
+const THEMES = {
+  aurora: { bg: C.bg, text: C.text, star: '#fff', logo: { dir: 'h', stops: [['0', C.mint], ['.33', C.blue], ['.66', C.violet], ['1', C.mint]] }, shadow: '#6d6a9c', glowDev: 6, blobs: [[C.green, 0.3], [C.blue, 0.3], [C.violet, 0.3]], accent: C.mint, glitch: ['#00F0FF', '#FF2E88'], extra: null },
+  noir: { bg: '#030304', text: '#f2f4f8', star: '#fff', logo: { dir: 'v', stops: [['0', '#ffffff'], ['.42', '#d9dde5'], ['.5', '#7d8494'], ['.62', '#c9ced8'], ['1', '#ffffff']] }, shadow: '#4b505c', glowDev: 4, blobs: [['#ffffff', 0.07], ['#8a93a6', 0.1], ['#ffffff', 0.05]], accent: '#ffffff', glitch: ['#ff2e4d', '#00e5ff'], extra: null },
+  matrix: { bg: '#010604', text: '#c8ffd9', star: '#3DF58A', logo: { dir: 'v', stops: [['0', '#e6fff0'], ['.35', '#3DF58A'], ['1', '#0c8f43']] }, shadow: '#1f6b3e', glowDev: 7, blobs: [['#1aff6a', 0.1], ['#0a7a35', 0.16], ['#1aff6a', 0.07]], accent: '#3DF58A', glitch: ['#ffffff', '#00ff88'], extra: 'rain' },
+  inferno: { bg: '#070202', text: '#ffe9dc', star: '#FFC233', logo: { dir: 'h', stops: [['0', '#FF2D4A'], ['.35', '#FF6A26'], ['.65', '#FFC233'], ['1', '#FF2D4A']] }, shadow: '#7a2e22', glowDev: 7, blobs: [['#FF2D4A', 0.26], ['#FF6A26', 0.22], ['#FFC233', 0.12]], accent: '#FF6A26', glitch: ['#FFC233', '#FF0033'], extra: 'embers' },
+  chat: { night: true, cat: true, phos: true, H: 420, ch: 27, ly: 150, py: 362, bg: C.bg, text: C.text, star: '#c9d1e0', logo: { dir: 'v', stops: [['0', '#ffffff'], ['.55', '#e8ecf3'], ['1', '#b9c6dd']] }, shadow: '#3d4a66', glowDev: 5, blobs: [[C.blue, 0.1], [C.blue, 0.16], ['#9db4ff', 0.06]], accent: C.mint, glitch: [C.blue, C.mint], extra: null },
+  gold: { bg: '#050403', text: '#fff6dc', star: '#FFE27A', logo: { dir: 'v', stops: [['0', '#FFF4C8'], ['.4', '#FFD45A'], ['.52', '#B8780C'], ['.66', '#F2B533'], ['1', '#FFF0B0']] }, shadow: '#6e5524', glowDev: 5, blobs: [['#FFC233', 0.13], ['#F29A12', 0.11], ['#FFE27A', 0.07]], accent: '#FFC233', glitch: ['#ffffff', '#FF6A26'], extra: null },
+};
+
+const HERO_THEME = 'chat';
+write('hero.svg', hero(THEMES[HERO_THEME]));
+if (process.argv.includes('--variants')) for (const k of Object.keys(THEMES)) write(`hero-${k}.svg`, hero(THEMES[k]));
