@@ -1,0 +1,63 @@
+name: Live profile
+
+# Rebuilds the live cards (apps, dashboard, stack ticker, contribution snake)
+# and publishes them to the `output` branch, which the README reads from.
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/live.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-profile
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Restore the last published cards
+        run: |
+          mkdir -p dist
+          if git fetch --quiet --depth=1 origin output; then
+            git archive FETCH_HEAD | tar -x -C dist
+          fi
+          rm -f dist/github-contribution-grid-snake*.svg
+
+      - name: Build the live cards
+        id: live
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/live.mjs --out dist ${{ github.event_name != 'schedule' && '--force' || '' }}
+
+      - name: Draw the contribution snake
+        if: steps.live.outputs.changed == 'true'
+        continue-on-error: true
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-light&color_snake=#9B7CFF
+            dist/snake-dark.svg?palette=github-dark&color_snake=#7FFBD9&color_dots=#161b22,#123a3a,#1d6b62,#3fb59a,#7FFBD9
+
+      - name: Publish to the output branch
+        if: steps.live.outputs.changed == 'true'
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          cd dist
+          git init --quiet -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit --quiet -m "live: $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push --quiet --force "https://x-access-token:${TOKEN}@github.com/${REPO}.git" output

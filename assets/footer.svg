@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170" role="img" aria-label="exit: thanks for stopping by">
+<title>exit: thanks for stopping by</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.z{animation:z 2.7s ease-out infinite;opacity:0}
+@keyframes z{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(18px,-30px)}}
+
+</style>
+<defs><clipPath id="frame"><rect width="1000" height="170" rx="18"/></clipPath>
+<clipPath id="tc"><rect x="136" y="50" height="34" width="0"><animate attributeName="width" calcMode="discrete" dur="12s" repeatCount="indefinite" keyTimes="0;0.0600;0.0700;0.0800;0.0900;0.8750" values="0;11;20;29;38;0"/></rect></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="170" rx="18" fill="#06070b"/>
+<rect width="1000" height="38" fill="#0c0e14"/>
+<line x1="0" y1="38" x2="1000" y2="38" stroke="#1b1f2b"/>
+<circle cx="22" cy="19" r="6" fill="#ff5f57"/><circle cx="42" cy="19" r="6" fill="#febc2e"/><circle cx="62" cy="19" r="6" fill="#28c840"/>
+<text x="445.4 453.2 461 468.8 476.6 492.2 507.8 515.6 523.4 531.2 539 546.8" y="23.5" font-size="13" fill="#8a93a6">syfer—logout</text>
+<text x="30 39 48 57 66 75 84 102 120" y="74" font-size="15" fill="#3DF5B5">syfer@x~%</text>
+<g clip-path="url(#tc)"><text x="138 147 156 165" y="74" font-size="15" fill="#e8ecf3">exit</text></g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" keyTimes="0.00000;0.13333;0.87500" values="0;1;0"/><text x="30 39 48 57 66 75 93 102 111 129 138 147 156 165 174 183 192 210 219 228" y="100" font-size="15" fill="#e8ecf3">thanksforstoppingby.</text></g><g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" keyTimes="0.00000;0.15833;0.87500" values="0;1;0"/><text x="30 39 48 66 75 84 93 111 120 129 138 156 165 174 183 201 210 219 228 237 246 264 273 282 291 300 309 327 336 345 354 363 381 390 408 417 435 444 453 462 471 480 489 498" y="122" font-size="15" fill="#8a93a6">newappslandherefirst.followalongonX:@0xSyfer</text></g><g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" keyTimes="0.00000;0.19167;0.87500" values="0;1;0"/><text x="30 39 48 57 66 75 84 93 111 120 129 138 147 156 165 174 183 192" y="144" font-size="15" fill="#4a5163">[Processcompleted]</text></g>
+<g opacity=".85"><text x="838.8 846 853.2 860.4 867.6 874.8 882 889.2 896.4" y="56" font-size="12" fill="#8a93a6">/\_____/\</text><text x="831.6 853.2 882 903.6" y="69.5" font-size="12" fill="#8a93a6">/--\</text><text x="824.4 838.8 846 867.6 889.2 896.4 910.8" y="83" font-size="12" fill="#8a93a6">(==~==)</text><text x="831.6 903.6" y="96.5" font-size="12" fill="#8a93a6">)(</text><text x="824.4 910.8" y="110" font-size="12" fill="#8a93a6">()</text><text x="817.2 831.6 853.2 882 903.6 918" y="123.5" font-size="12" fill="#8a93a6">(()())</text><text x="810 817.2 824.4 831.6 838.8 846 853.2 860.4 867.6 874.8 882 889.2 896.4 903.6 910.8 918 925.2" y="137" font-size="12" fill="#8a93a6">(__(__)___(__)__)</text></g>
+<g class="z" style="animation-delay:0s"><text x="922" y="64" font-size="12" fill="#7AA8FF">z</text></g><g class="z" style="animation-delay:0.9s"><text x="927" y="61" font-size="14" fill="#7AA8FF">Z</text></g><g class="z" style="animation-delay:1.8s"><text x="932" y="58" font-size="16" fill="#7AA8FF">z</text></g>
+</g>
+<rect x=".5" y=".5" width="999" height="169" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+</svg>

@@ -1,59 +1,91 @@
-<h1 align="center">Syfer</h1>
+<!--
+  Syfer · profile README
+  Static animations live in /assets (built by scripts/static.mjs).
+  Live cards live on the `output` branch (built by scripts/live.mjs every 30 min, see .github/workflows/live.yml).
+  Every animation is a hand-built SVG: no GIFs, no JavaScript.
+-->
 
-<p align="center"><b>Developer · Web applications · Crypto &amp; creative technology</b></p>
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="SYFER. I build tools for X.">
+</p>
 
-<p align="center"><a href="https://github.com/0xSyfer?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/0xSyfer?style=for-the-badge&amp;logo=github&amp;label=followers"/></a> <a href="https://github.com/0xSyfer?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/repositories-8-6250d6?style=for-the-badge&amp;logo=github"/></a> <a href="https://x.com/0xSyfer"><img alt="X" src="https://img.shields.io/badge/X-0xSyfer-000000?style=for-the-badge&amp;logo=x"/></a></p>
+<p align="center">
+  <a href="https://x.com/0xSyfer"><img src="https://img.shields.io/badge/X-@0xSyfer-0b0d13?style=for-the-badge&logo=x&logoColor=white&labelColor=06070b" alt="X @0xSyfer"></a>
+  <a href="https://syfer.fun"><img src="https://img.shields.io/badge/web-syfer.fun-0b0d13?style=for-the-badge&logo=googlechrome&logoColor=7FFBD9&labelColor=06070b" alt="syfer.fun"></a>
+  <a href="https://github.com/0xSyfer?tab=followers"><img src="https://img.shields.io/github/followers/0xSyfer?style=for-the-badge&logo=github&logoColor=white&label=followers&color=0b0d13&labelColor=06070b" alt="GitHub followers"></a>
+  <img src="https://komarev.com/ghpvc/?username=0xSyfer&style=for-the-badge&color=0b0d13&label=PROFILE%20VIEWS" alt="Profile views">
+</p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"/><img alt="GitHub overview" src="./assets/stats-light.svg" width="100%"/></picture></p>
+<p align="center">
+  <b>Syfer</b>, indie builder. I make Chrome extensions that give X superpowers:<br>
+  an AI agent that replies in your own voice, a truth score on every profile, a crypto cult radar,<br>
+  and the cleanup tools to match. Everything runs in your browser.
+</p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/planet-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/planet-light.svg"/><img alt="Repository universe" src="./assets/planet-light.svg" width="100%"/></picture></p>
+<p align="center">
+  <img src="assets/cat.svg" width="100%" alt="An ASCII cat walks in, meows, naps and walks off">
+</p>
 
-## Start here
+<p align="center">
+  <img src="assets/h-apps.svg" width="100%" alt="~/apps">
+</p>
 
-- [LamaLinkedIn](https://github.com/0xSyfer/LamaLinkedIn) ★2: Lama LinkedIn is a Chrome extension that boosts LinkedIn prospecting with a guided mode and an agent-assisted mode: like highlighting, smart comment/m
+<p align="center">
+  <a href="https://github.com/0xSyfer/Aurora"><img src="https://raw.githubusercontent.com/0xSyfer/0xSyfer/output/app-aurora.svg" width="100%" alt="Aurora: your X agent. AI replies in your own voice, plus likes, follows and reposts on autopilot."></a>
+</p>
+<p align="center">
+  <a href="https://github.com/0xSyfer/Snip"><img src="https://raw.githubusercontent.com/0xSyfer/0xSyfer/output/app-snip.svg" width="49%" alt="Snip: unfollow cleaner for X"></a>
+  <a href="https://github.com/0xSyfer/Sniff"><img src="https://raw.githubusercontent.com/0xSyfer/0xSyfer/output/app-sniff.svg" width="49%" alt="Sniff: truth score for X accounts"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/0xSyfer/Flock"><img src="https://raw.githubusercontent.com/0xSyfer/0xSyfer/output/app-flock.svg" width="49%" alt="Flock: crypto cult radar for X"></a>
+  <a href="https://github.com/0xSyfer/Pyre"><img src="https://raw.githubusercontent.com/0xSyfer/0xSyfer/output/app-pyre.svg" width="49%" alt="Pyre: burn the noise in your X replies"></a>
+</p>
 
-- [GTRX](https://github.com/0xSyfer/GTRX) ★2: Introducing $GTRX, the revolutionary MemeCoin on the Tron blockchain, launched on SunPump ! Join the movement, embrace the power of memes, and be part
+<p align="center">
+  <img src="assets/h-live.svg" width="100%" alt="~/live">
+</p>
 
-- [0xSyfer](https://github.com/0xSyfer/0xSyfer) ★1: Source code and documentation
+<p align="center">
+  <img src="https://raw.githubusercontent.com/0xSyfer/0xSyfer/output/dashboard.svg" width="100%" alt="Live dashboard: contributions, streaks, code shipped and latest commits">
+</p>
 
-- [Syfer](https://github.com/0xSyfer/Syfer) ★1: Source code and documentation
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xSyfer/0xSyfer/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xSyfer/0xSyfer/output/snake.svg">
+    <img src="https://raw.githubusercontent.com/0xSyfer/0xSyfer/output/snake.svg" width="100%" alt="A snake eating the contribution graph">
+  </picture>
+</p>
 
-- [mihao](https://github.com/0xSyfer/mihao) ★0: MI HAO: Warrior Cat — a free browser beat&#x27;em-up for the $MIHAO community
+<p align="center">
+  <img src="assets/h-stack.svg" width="100%" alt="~/stack">
+</p>
 
-- [Lilpump](https://github.com/0xSyfer/Lilpump) ★0: ESSKEETIT - Ultra-smooth, animated one-page site for Lil Pump’s $LILPUMP memecoin on Solana. Dark-rose &amp; dark-green rap aesthetic, scroll-triggered vi
+<p align="center">
+  <img src="https://raw.githubusercontent.com/0xSyfer/0xSyfer/output/ticker.svg" width="100%" alt="Languages and tools">
+</p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/top-stars-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/top-stars-light.svg"/><img alt="Most starred repositories" src="./assets/top-stars-light.svg" width="100%"/></picture></p>
+<p align="center">
+  <img src="assets/h-more.svg" width="100%" alt="~/archive">
+</p>
 
-## By the numbers
+<div align="center">
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/city-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/city-light.svg"/><img alt="Repository city" src="./assets/city-light.svg" width="100%"/></picture></p>
+| | |
+|:--|:--|
+| [**MI HAO: Warrior Cat**](https://github.com/0xSyfer/mihao) | a free browser beat'em-up for the $MIHAO community |
+| [**Grumpycator**](https://github.com/0xSyfer/GCT) | create, customize and save your own grumpy cat |
+| [**Lama LinkedIn**](https://github.com/0xSyfer/LamaLinkedIn) | LinkedIn prospecting extension, guided or agent-assisted |
+| [**$LILPUMP**](https://github.com/0xSyfer/Lilpump) | an animated one-page site for a Solana memecoin |
+| [**$GTRX**](https://github.com/0xSyfer/GTRX) | a memecoin site on Tron |
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/growth-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/growth-light.svg"/><img alt="Repository growth" src="./assets/growth-light.svg" width="100%"/></picture></p>
+</div>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg"/><img alt="Programming languages" src="./assets/languages-light.svg" width="100%"/></picture></p>
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="exit: thanks for stopping by">
+</p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/punchcard-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/punchcard-light.svg"/><img alt="Repository creation by hour" src="./assets/punchcard-light.svg" width="100%"/></picture></p>
-
-## All repositories
-
-- [GCT](https://github.com/0xSyfer/GCT) ★0: Grumpycator is a fun platform to create, customize, and save your own grumpy cat. Use playful tools to design unique and quirky feline frien
-
-- [GTRX](https://github.com/0xSyfer/GTRX) ★2: Introducing $GTRX, the revolutionary MemeCoin on the Tron blockchain, launched on SunPump ! Join the movement, embrace the power of memes, a
-
-- [0xSyfer](https://github.com/0xSyfer/0xSyfer) ★1: 
-
-- [LamaLinkedIn](https://github.com/0xSyfer/LamaLinkedIn) ★2: Lama LinkedIn is a Chrome extension that boosts LinkedIn prospecting with a guided mode and an agent-assisted mode: like highlighting, smart
-
-- [Lilpump](https://github.com/0xSyfer/Lilpump) ★0: ESSKEETIT - Ultra-smooth, animated one-page site for Lil Pump’s $LILPUMP memecoin on Solana. Dark-rose &amp; dark-green rap aesthetic, scroll-tr
-
-- [Lust](https://github.com/0xSyfer/Lust) ★0: Lust is a professional website for photographer Esteban Luiz, offering an elegant interface to showcase galleries, manage portfolios, and al
-
-- [mihao](https://github.com/0xSyfer/mihao) ★0: MI HAO: Warrior Cat — a free browser beat&#x27;em-up for the $MIHAO community
-
-- [Syfer](https://github.com/0xSyfer/Syfer) ★1: 
-
-## Say hi
-
-Follow me on [GitHub](https://github.com/0xSyfer) or [X @0xSyfer](https://x.com/0xSyfer).
-
-<p align="center"><sub>Auto-generated from GitHub public repositories · 8 repositories · 6 stars.</sub></p>
+<p align="center">
+  <sub>Every animation on this page is a hand-built SVG. The live cards rebuild themselves every 30 minutes with GitHub Actions.</sub>
+</p>
