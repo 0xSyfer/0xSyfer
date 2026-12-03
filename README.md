@@ -70,17 +70,13 @@
   <img src="assets/h-more.svg" width="100%" alt="~/archive">
 </p>
 
-<div align="center">
-
-| | |
-|:--|:--|
-| [**MI HAO: Warrior Cat**](https://github.com/0xSyfer/mihao) | a free browser beat'em-up for the $MIHAO community |
-| [**Grumpycator**](https://github.com/0xSyfer/GCT) | create, customize and save your own grumpy cat |
-| [**Lama LinkedIn**](https://github.com/0xSyfer/LamaLinkedIn) | LinkedIn prospecting extension, guided or agent-assisted |
-| [**$LILPUMP**](https://github.com/0xSyfer/Lilpump) | an animated one-page site for a Solana memecoin |
-| [**$GTRX**](https://github.com/0xSyfer/GTRX) | a memecoin site on Tron |
-
-</div>
+<table align="center">
+  <tr><td><a href="https://github.com/0xSyfer/mihao"><b>MI HAO: Warrior Cat</b></a></td><td>a free browser beat'em-up for the $MIHAO community</td></tr>
+  <tr><td><a href="https://github.com/0xSyfer/GCT"><b>Grumpycator</b></a></td><td>create, customize and save your own grumpy cat</td></tr>
+  <tr><td><a href="https://github.com/0xSyfer/LamaLinkedIn"><b>Lama LinkedIn</b></a></td><td>LinkedIn prospecting extension, guided or agent-assisted</td></tr>
+  <tr><td><a href="https://github.com/0xSyfer/Lilpump"><b>$LILPUMP</b></a></td><td>an animated one-page site for a Solana memecoin</td></tr>
+  <tr><td><a href="https://github.com/0xSyfer/GTRX"><b>$GTRX</b></a></td><td>a memecoin site on Tron</td></tr>
+</table>
 
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="exit: thanks for stopping by">
