@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-label="Live: 157 contributions in the last 12 months">
+<title>Live: 157 contributions in the last 12 months</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+
+.od{animation-duration:2.4s;animation-fill-mode:both;animation-timing-function:cubic-bezier(.12,.86,.22,1)}
+@keyframes od0{to{transform:translateY(-437px)}}.od0{animation-name:od0}
+@keyframes od1{to{transform:translateY(-480.7px)}}.od1{animation-name:od1}
+@keyframes od2{to{transform:translateY(-524.4px)}}.od2{animation-name:od2}
+@keyframes od3{to{transform:translateY(-568.1px)}}.od3{animation-name:od3}
+@keyframes od4{to{transform:translateY(-611.8px)}}.od4{animation-name:od4}
+@keyframes od5{to{transform:translateY(-655.5px)}}.od5{animation-name:od5}
+@keyframes od6{to{transform:translateY(-699.2px)}}.od6{animation-name:od6}
+@keyframes od7{to{transform:translateY(-742.9px)}}.od7{animation-name:od7}
+@keyframes od8{to{transform:translateY(-786.6px)}}.od8{animation-name:od8}
+@keyframes od9{to{transform:translateY(-830.3px)}}.od9{animation-name:od9}
+.rise{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+.slide{animation:slide .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes slide{from{opacity:0;transform:translateX(16px)}}
+.fadein{animation:fade 1.2s ease both;animation-delay:1.6s}
+@keyframes fade{from{opacity:0}}
+.draw{stroke-dasharray:1 1;animation:draw 2.2s cubic-bezier(.4,.1,.2,1) .5s both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.live{animation:live 1.4s ease-in-out infinite}
+@keyframes live{50%{opacity:.25}}
+
+</style>
+<defs><clipPath id="frame"><rect width="1000" height="380" rx="18"/></clipPath>
+<linearGradient id="lineG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7FFBD9"/><stop offset=".5" stop-color="#7AA8FF"/><stop offset="1" stop-color="#D98BFF"/></linearGradient>
+<linearGradient id="areaG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7AA8FF" stop-opacity=".28"/><stop offset="1" stop-color="#7AA8FF" stop-opacity="0"/></linearGradient>
+<filter id="lglow" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="380" rx="18" fill="#06070b"/>
+<rect width="1000" height="38" fill="#0c0e14"/>
+<line x1="0" y1="38" x2="1000" y2="38" stroke="#1b1f2b"/>
+<circle cx="22" cy="19" r="6" fill="#ff5f57"/><circle cx="42" cy="19" r="6" fill="#febc2e"/><circle cx="62" cy="19" r="6" fill="#28c840"/>
+<text x="386.9 394.7 402.5 410.3 418.1 425.9 433.7 441.5 449.3 457.1 464.9 472.7 488.3 503.9 511.7 519.5 527.3 535.1 542.9 558.5 566.3 574.1 581.9 589.7 597.5 605.3" y="23.5" font-size="13" fill="#8a93a6">syfer@github—status--watch</text>
+<rect x="908" y="10" width="72" height="19" rx="9.5" fill="#ff3b5c" fill-opacity=".14" stroke="#ff3b5c" stroke-opacity=".5"/>
+<circle class="live" cx="921" cy="19.5" r="3.6" fill="#ff3b5c"/>
+<text x="930 937.4 944.8 952.2" y="24" font-size="11" fill="#ff8da1" font-weight="700" letter-spacing="1">LIVE</text>
+<text x="96 102.6 109.2 115.8 122.4 129 142.2 148.8 162 168.6 175.2 188.4 195 201.6 208.2 221.4 234.6 241.2 247.8 254.4 261 274.2 280.8 287.4" y="24" font-size="11" fill="#4a5163">synced05Dec2026·08:58UTC</text>
+<g class="rise" style="animation-delay:0.1s">
+<rect x="24" y="58" width="180.8" height="104" rx="12" fill="#0b0d13" stroke="#ffffff" stroke-opacity=".06"/>
+<rect x="24" y="72" width="3" height="22" rx="1.5" fill="#7FFBD9"/>
+<text x="40 47.6 55.2 62.8 70.4 78 85.6 93.2 100.8 108.4 116 123.6 131.2" y="88" font-size="11" fill="#8a93a6" letter-spacing="1">CONTRIBUTIONS</text>
+<clipPath id="od0"><rect x="36" y="97.8" width="76.4" height="44.84"/></clipPath><g clip-path="url(#od0)"><text class="od od1" style="animation-delay:0.3s" x="40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40" y="132 175.7 219.4 263.1 306.8 350.5 394.2 437.9 481.6 525.3 569 612.7 656.4 700.1 743.8 787.5 831.2 874.9 918.6 962.3" font-size="38" fill="#e8ecf3" font-weight="700">01234567890123456789</text><text class="od od5" style="animation-delay:0.39s" x="62.8 62.8 62.8 62.8 62.8 62.8 62.8 62.8 62.8 62.8 62.8 62.8 62.8 62.8 62.8 62.8 62.8 62.8 62.8 62.8" y="132 175.7 219.4 263.1 306.8 350.5 394.2 437.9 481.6 525.3 569 612.7 656.4 700.1 743.8 787.5 831.2 874.9 918.6 962.3" font-size="38" fill="#e8ecf3" font-weight="700">01234567890123456789</text><text class="od od7" style="animation-delay:0.48s" x="85.6 85.6 85.6 85.6 85.6 85.6 85.6 85.6 85.6 85.6 85.6 85.6 85.6 85.6 85.6 85.6 85.6 85.6 85.6 85.6" y="132 175.7 219.4 263.1 306.8 350.5 394.2 437.9 481.6 525.3 569 612.7 656.4 700.1 743.8 787.5 831.2 874.9 918.6 962.3" font-size="38" fill="#e8ecf3" font-weight="700">01234567890123456789</text></g>
+<text x="40 46.6 53.2 59.8 73 79.6 92.8 99.4 106 112.6 119.2 125.8" y="151" font-size="11" fill="#4a5163">last12months</text>
+</g><g class="rise" style="animation-delay:0.18s">
+<rect x="216.8" y="58" width="180.8" height="104" rx="12" fill="#0b0d13" stroke="#ffffff" stroke-opacity=".06"/>
+<rect x="216.8" y="72" width="3" height="22" rx="1.5" fill="#7AA8FF"/>
+<text x="232.8 240.4 248 255.6 263.2 270.8 286 293.6 301.2 308.8" y="88" font-size="11" fill="#8a93a6" letter-spacing="1">ACTIVEDAYS</text>
+<clipPath id="od1"><rect x="228.8" y="97.8" width="53.6" height="44.84"/></clipPath><g clip-path="url(#od1)"><text class="od od2" style="animation-delay:0.42s" x="232.8 232.8 232.8 232.8 232.8 232.8 232.8 232.8 232.8 232.8 232.8 232.8 232.8 232.8 232.8 232.8 232.8 232.8 232.8 232.8" y="132 175.7 219.4 263.1 306.8 350.5 394.2 437.9 481.6 525.3 569 612.7 656.4 700.1 743.8 787.5 831.2 874.9 918.6 962.3" font-size="38" fill="#e8ecf3" font-weight="700">01234567890123456789</text><text class="od od6" style="animation-delay:0.51s" x="255.6 255.6 255.6 255.6 255.6 255.6 255.6 255.6 255.6 255.6 255.6 255.6 255.6 255.6 255.6 255.6 255.6 255.6 255.6 255.6" y="132 175.7 219.4 263.1 306.8 350.5 394.2 437.9 481.6 525.3 569 612.7 656.4 700.1 743.8 787.5 831.2 874.9 918.6 962.3" font-size="38" fill="#e8ecf3" font-weight="700">01234567890123456789</text></g>
+<text x="232.8 239.4 246 252.6 265.8 272.4 285.6 292.2 298.8 305.4 312 318.6" y="151" font-size="11" fill="#4a5163">last12months</text>
+</g><g class="rise" style="animation-delay:0.26s">
+<rect x="409.6" y="58" width="180.8" height="104" rx="12" fill="#0b0d13" stroke="#ffffff" stroke-opacity=".06"/>
+<rect x="409.6" y="72" width="3" height="22" rx="1.5" fill="#D98BFF"/>
+<text x="425.6 433.2 440.8 448.4 463.6 471.2 478.8 486.4 494 501.6" y="88" font-size="11" fill="#8a93a6" letter-spacing="1">BESTSTREAK</text>
+<clipPath id="od2"><rect x="421.6" y="97.8" width="30.8" height="44.84"/></clipPath><g clip-path="url(#od2)"><text class="od od4" style="animation-delay:0.54s" x="425.6 425.6 425.6 425.6 425.6 425.6 425.6 425.6 425.6 425.6 425.6 425.6 425.6 425.6 425.6 425.6 425.6 425.6 425.6 425.6" y="132 175.7 219.4 263.1 306.8 350.5 394.2 437.9 481.6 525.3 569 612.7 656.4 700.1 743.8 787.5 831.2 874.9 918.6 962.3" font-size="38" fill="#e8ecf3" font-weight="700">01234567890123456789</text></g>
+<text x="425.6 432.2 438.8 445.4 458.6 465.2 478.4 491.6 498.2 504.8" y="151" font-size="11" fill="#4a5163">daysinarow</text>
+</g><g class="rise" style="animation-delay:0.34s">
+<rect x="602.4" y="58" width="180.8" height="104" rx="12" fill="#0b0d13" stroke="#ffffff" stroke-opacity=".06"/>
+<rect x="602.4" y="72" width="3" height="22" rx="1.5" fill="#FFC233"/>
+<text x="618.4 626 633.6 641.2 648.8 656.4 671.6 679.2 686.8 694.4" y="88" font-size="11" fill="#8a93a6" letter-spacing="1">CHROMEAPPS</text>
+<clipPath id="od3"><rect x="614.4" y="97.8" width="30.8" height="44.84"/></clipPath><g clip-path="url(#od3)"><text class="od od5" style="animation-delay:0.66s" x="618.4 618.4 618.4 618.4 618.4 618.4 618.4 618.4 618.4 618.4 618.4 618.4 618.4 618.4 618.4 618.4 618.4 618.4 618.4 618.4" y="132 175.7 219.4 263.1 306.8 350.5 394.2 437.9 481.6 525.3 569 612.7 656.4 700.1 743.8 787.5 831.2 874.9 918.6 962.3" font-size="38" fill="#e8ecf3" font-weight="700">01234567890123456789</text></g>
+<text x="618.4 625 631.6 638.2 651.4 658 671.2 677.8 684.4 691 697.6 704.2" y="151" font-size="11" fill="#4a5163">openonGitHub</text>
+</g><g class="rise" style="animation-delay:0.42s">
+<rect x="795.2" y="58" width="180.8" height="104" rx="12" fill="#0b0d13" stroke="#ffffff" stroke-opacity=".06"/>
+<rect x="795.2" y="72" width="3" height="22" rx="1.5" fill="#FF6A26"/>
+<text x="811.2 818.8 826.4 834 849.2 856.8 864.4 872 879.6 887.2 894.8" y="88" font-size="11" fill="#8a93a6" letter-spacing="1">CODESHIPPED</text>
+<clipPath id="od4"><rect x="807.2" y="97.8" width="76.4" height="44.84"/></clipPath><g clip-path="url(#od4)"><text class="od od2" style="animation-delay:0.78s" x="811.2 811.2 811.2 811.2 811.2 811.2 811.2 811.2 811.2 811.2 811.2 811.2 811.2 811.2 811.2 811.2 811.2 811.2 811.2 811.2" y="132 175.7 219.4 263.1 306.8 350.5 394.2 437.9 481.6 525.3 569 612.7 656.4 700.1 743.8 787.5 831.2 874.9 918.6 962.3" font-size="38" fill="#e8ecf3" font-weight="700">01234567890123456789</text><text x="834" y="132" font-size="38" fill="#e8ecf3" font-weight="700">.</text><text class="od od9" style="animation-delay:0.96s" x="856.8 856.8 856.8 856.8 856.8 856.8 856.8 856.8 856.8 856.8 856.8 856.8 856.8 856.8 856.8 856.8 856.8 856.8 856.8 856.8" y="132 175.7 219.4 263.1 306.8 350.5 394.2 437.9 481.6 525.3 569 612.7 656.4 700.1 743.8 787.5 831.2 874.9 918.6 962.3" font-size="38" fill="#e8ecf3" font-weight="700">01234567890123456789</text></g><text x="883.6 895" y="132" font-size="17.1" fill="#8a93a6" font-weight="700">MB</text>
+<text x="811.2 817.8 824.4 831 837.6 844.2 857.4 864 870.6 877.2 883.8 890.4" y="151" font-size="11" fill="#4a5163">publicsource</text>
+</g>
+<g class="rise" style="animation-delay:.5s">
+<rect x="24" y="178" width="590" height="180" rx="12" fill="#0b0d13" stroke="#ffffff" stroke-opacity=".06"/>
+<text x="42 49.6 57.2 64.8 72.4 80 87.6 95.2 102.8 110.4 118 125.6 140.8 148.4 156 163.6 171.2" y="204" font-size="11" fill="#8a93a6" letter-spacing="1">CONTRIBUTIONPULSE</text>
+<text x="490.4 497 503.6 510.2 516.8 523.4 536.6 549.8 556.4 569.6 576.2 582.8 589.4 596" y="204" font-size="11" fill="#4a5163">weekly·26weeks</text>
+<line x1="42" x2="596" y1="259" y2="259" stroke="#ffffff" stroke-opacity=".04"/><line x1="42" x2="596" y1="282" y2="282" stroke="#ffffff" stroke-opacity=".04"/><line x1="42" x2="596" y1="305" y2="305" stroke="#ffffff" stroke-opacity=".04"/>
+<path d="M42 328C45.69 325.56 56.77 315.11 64.16 313.36C71.55 311.62 78.93 317.89 86.32 317.55C93.71 317.2 101.09 310.58 108.48 311.27C115.87 311.97 123.25 318.94 130.64 321.73C138.03 324.52 145.41 326.95 152.8 328C160.19 329.05 167.57 328 174.96 328C182.35 328 189.73 328 197.12 328C204.51 328 211.89 328 219.28 328C226.67 328 234.05 328 241.44 328C248.83 328 256.21 328 263.6 328C270.99 328 278.37 328 285.76 328C293.15 328 300.53 328 307.92 328C315.31 328 322.69 328 330.08 328C337.47 328 344.85 328 352.24 328C359.63 328 367.01 328 374.4 328C381.79 328 389.17 328 396.56 328C403.95 328 411.33 336.02 418.72 328C426.11 319.98 433.49 279.91 440.88 279.91C448.27 279.91 455.65 319.98 463.04 328C470.43 336.02 477.81 328 485.2 328C492.59 328 499.97 328 507.36 328C514.75 328 522.13 332.18 529.52 328C536.91 323.82 544.29 306.39 551.68 302.91C559.07 299.42 566.45 318.24 573.84 307.09C581.23 295.94 592.31 247.85 596 236L596 328L42 328Z" fill="url(#areaG)" class="fadein"/>
+<path d="M42 328C45.69 325.56 56.77 315.11 64.16 313.36C71.55 311.62 78.93 317.89 86.32 317.55C93.71 317.2 101.09 310.58 108.48 311.27C115.87 311.97 123.25 318.94 130.64 321.73C138.03 324.52 145.41 326.95 152.8 328C160.19 329.05 167.57 328 174.96 328C182.35 328 189.73 328 197.12 328C204.51 328 211.89 328 219.28 328C226.67 328 234.05 328 241.44 328C248.83 328 256.21 328 263.6 328C270.99 328 278.37 328 285.76 328C293.15 328 300.53 328 307.92 328C315.31 328 322.69 328 330.08 328C337.47 328 344.85 328 352.24 328C359.63 328 367.01 328 374.4 328C381.79 328 389.17 328 396.56 328C403.95 328 411.33 336.02 418.72 328C426.11 319.98 433.49 279.91 440.88 279.91C448.27 279.91 455.65 319.98 463.04 328C470.43 336.02 477.81 328 485.2 328C492.59 328 499.97 328 507.36 328C514.75 328 522.13 332.18 529.52 328C536.91 323.82 544.29 306.39 551.68 302.91C559.07 299.42 566.45 318.24 573.84 307.09C581.23 295.94 592.31 247.85 596 236" fill="none" stroke="url(#lineG)" stroke-width="2.6" stroke-linecap="round" pathLength="1" class="draw" filter="url(#lglow)"/>
+<g class="fadein" style="animation-delay:2.2s"><circle cx="596" cy="236" r="4" fill="#7FFBD9"/><text x="538 544.2 556.6 562.8 569 575.2" y="240" font-size="10" fill="#7FFBD9">44peak</text></g>
+<circle r="5" fill="#fff" filter="url(#lglow)" opacity=".95"><animateMotion dur="7s" begin="2s" repeatCount="indefinite" path="M42 328C45.69 325.56 56.77 315.11 64.16 313.36C71.55 311.62 78.93 317.89 86.32 317.55C93.71 317.2 101.09 310.58 108.48 311.27C115.87 311.97 123.25 318.94 130.64 321.73C138.03 324.52 145.41 326.95 152.8 328C160.19 329.05 167.57 328 174.96 328C182.35 328 189.73 328 197.12 328C204.51 328 211.89 328 219.28 328C226.67 328 234.05 328 241.44 328C248.83 328 256.21 328 263.6 328C270.99 328 278.37 328 285.76 328C293.15 328 300.53 328 307.92 328C315.31 328 322.69 328 330.08 328C337.47 328 344.85 328 352.24 328C359.63 328 367.01 328 374.4 328C381.79 328 389.17 328 396.56 328C403.95 328 411.33 336.02 418.72 328C426.11 319.98 433.49 279.91 440.88 279.91C448.27 279.91 455.65 319.98 463.04 328C470.43 336.02 477.81 328 485.2 328C492.59 328 499.97 328 507.36 328C514.75 328 522.13 332.18 529.52 328C536.91 323.82 544.29 306.39 551.68 302.91C559.07 299.42 566.45 318.24 573.84 307.09C581.23 295.94 592.31 247.85 596 236" calcMode="linear"/></circle>
+<text x="122.64 128.84 135.04" y="348" font-size="10" fill="#4a5163">Jul</text><text x="211.28 217.48 223.68" y="348" font-size="10" fill="#4a5163">Aug</text><text x="322.08 328.28 334.48" y="348" font-size="10" fill="#4a5163">Sep</text><text x="410.72 416.92 423.12" y="348" font-size="10" fill="#4a5163">Oct</text><text x="499.36 505.56 511.76" y="348" font-size="10" fill="#4a5163">Nov</text>
+</g>
+<g class="rise" style="animation-delay:.6s">
+<rect x="626" y="178" width="350" height="180" rx="12" fill="#0b0d13" stroke="#ffffff" stroke-opacity=".06"/>
+<text x="644 651.6 659.2 666.8 674.4 682 697.2 704.8 712.4 720 727.6" y="204" font-size="11" fill="#8a93a6" letter-spacing="1">LATESTSHIPS</text>
+<g class="slide" style="animation-delay:0.9s">
+<circle cx="648" cy="228" r="3.5" fill="#8a93a6"/>
+<text x="660 667.4 674.8 682.2 689.6" y="232" font-size="12" fill="#e8ecf3" font-weight="700">Syfer</text>
+<text x="918.4 925 938.2 944.8 951.4" y="232" font-size="11" fill="#4a5163">03Dec</text>
+<text x="660" y="247" font-size="11.5" fill="#8a93a6" class="sans">Apps: coming soon until the Chrome Web …</text>
+</g><g class="slide" style="animation-delay:1.05s">
+<circle cx="648" cy="261" r="3.5" fill="#FF6A26"/>
+<text x="660 667.4 674.8 682.2" y="265" font-size="12" fill="#e8ecf3" font-weight="700">Pyre</text>
+<text x="918.4 925 938.2 944.8 951.4" y="265" font-size="11" fill="#4a5163">03Dec</text>
+<text x="660" y="280" font-size="11.5" fill="#8a93a6" class="sans">Syfer Pro: live checkout key, Chrome We…</text>
+</g><g class="slide" style="animation-delay:1.2s">
+<circle cx="648" cy="294" r="3.5" fill="#FF3347"/>
+<text x="660 667.4 674.8 682.2" y="298" font-size="12" fill="#e8ecf3" font-weight="700">Snip</text>
+<text x="918.4 925 938.2 944.8 951.4" y="298" font-size="11" fill="#4a5163">03Dec</text>
+<text x="660" y="313" font-size="11.5" fill="#8a93a6" class="sans">Syfer Pro: live checkout key, Chrome We…</text>
+</g><g class="slide" style="animation-delay:1.35s">
+<circle cx="648" cy="327" r="3.5" fill="#FFC233"/>
+<text x="660 667.4 674.8 682.2 689.6" y="331" font-size="12" fill="#e8ecf3" font-weight="700">Flock</text>
+<text x="918.4 925 938.2 944.8 951.4" y="331" font-size="11" fill="#4a5163">03Dec</text>
+<text x="660" y="346" font-size="11.5" fill="#8a93a6" class="sans">Syfer Pro: live checkout key, Chrome We…</text>
+</g>
+</g>
+</g>
+<rect x=".5" y=".5" width="999" height="379" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+</svg>

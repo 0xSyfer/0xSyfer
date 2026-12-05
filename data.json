@@ -1,0 +1,269 @@
+{
+  "synced": "05 Dec 2026 · 08:58 UTC",
+  "user": {
+    "followers": 2,
+    "publicRepos": 14
+  },
+  "stars": 4,
+  "repoCount": 11,
+  "langs": {
+    "JavaScript": 1381566,
+    "HTML": 895308,
+    "CSS": 214465,
+    "TypeScript": 378207,
+    "Shell": 1355,
+    "Dockerfile": 1015,
+    "Python": 17669
+  },
+  "calendar": {
+    "total": 157,
+    "active": 26,
+    "best": 4,
+    "current": 0,
+    "weeks": [
+      {
+        "start": "2026-06-07",
+        "n": 0
+      },
+      {
+        "start": "2026-06-14",
+        "n": 7
+      },
+      {
+        "start": "2026-06-21",
+        "n": 5
+      },
+      {
+        "start": "2026-06-28",
+        "n": 8
+      },
+      {
+        "start": "2026-07-05",
+        "n": 3
+      },
+      {
+        "start": "2026-07-12",
+        "n": 0
+      },
+      {
+        "start": "2026-07-19",
+        "n": 0
+      },
+      {
+        "start": "2026-07-26",
+        "n": 0
+      },
+      {
+        "start": "2026-08-02",
+        "n": 0
+      },
+      {
+        "start": "2026-08-09",
+        "n": 0
+      },
+      {
+        "start": "2026-08-16",
+        "n": 0
+      },
+      {
+        "start": "2026-08-23",
+        "n": 0
+      },
+      {
+        "start": "2026-08-30",
+        "n": 0
+      },
+      {
+        "start": "2026-09-06",
+        "n": 0
+      },
+      {
+        "start": "2026-09-13",
+        "n": 0
+      },
+      {
+        "start": "2026-09-20",
+        "n": 0
+      },
+      {
+        "start": "2026-09-27",
+        "n": 0
+      },
+      {
+        "start": "2026-10-04",
+        "n": 0
+      },
+      {
+        "start": "2026-10-11",
+        "n": 23
+      },
+      {
+        "start": "2026-10-18",
+        "n": 0
+      },
+      {
+        "start": "2026-10-25",
+        "n": 0
+      },
+      {
+        "start": "2026-11-01",
+        "n": 0
+      },
+      {
+        "start": "2026-11-08",
+        "n": 0
+      },
+      {
+        "start": "2026-11-15",
+        "n": 12
+      },
+      {
+        "start": "2026-11-22",
+        "n": 10
+      },
+      {
+        "start": "2026-11-29",
+        "n": 44
+      }
+    ]
+  },
+  "apps": [
+    {
+      "key": "aurora",
+      "repo": "Aurora",
+      "accent": "#7AA8FF",
+      "accent2": "#D98BFF",
+      "manifest": "manifest.json",
+      "tag": "X agent",
+      "tagline": "Your X agent that replies like you.",
+      "bullets": [
+        "Replies in your own voice, never \"Great insight!\"",
+        "Likes, follows and reposts on autopilot",
+        "Your own AI key: about $0.40 per 1,000 replies"
+      ],
+      "description": "Your X agent: AI replies in your own voice, plus likes, follows and reposts on autopilot. Bring your own Claude key.",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed": "2026-12-03T04:59:57Z",
+      "version": "1.5.0",
+      "last": {
+        "msg": "Syfer Pro: live checkout key, Chrome Web Store listing for the launch",
+        "date": "2026-12-03T01:24:52Z"
+      }
+    },
+    {
+      "key": "snip",
+      "repo": "Snip",
+      "accent": "#FF3347",
+      "accent2": "#FF7A7F",
+      "manifest": "manifest.json",
+      "tag": "unfollow cleaner",
+      "tagline": "Unfollow the dead weight. Remove the fakes.",
+      "bullets": [
+        "Non-followers, ghosts and eggs in one scan",
+        "Fake followers removed, with the proof",
+        "See who unfollowed you"
+      ],
+      "description": "Unfollow who doesn’t follow back, ghosts and eggs, see who unfollowed you, and remove fake followers with proof.",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed": "2026-12-03T04:59:55Z",
+      "version": "1.5.0",
+      "last": {
+        "msg": "Syfer Pro: live checkout key, Chrome Web Store listing for the launch",
+        "date": "2026-12-03T01:24:52Z"
+      }
+    },
+    {
+      "key": "sniff",
+      "repo": "Sniff",
+      "accent": "#9B7CFF",
+      "accent2": "#D9A066",
+      "manifest": "manifest.json",
+      "tag": "truth score",
+      "tagline": "A truth score on every X account.",
+      "bullets": [
+        "A 1 to 100 score on every profile picture",
+        "Real audience vs fake followers",
+        "Fair price per post: book or don't"
+      ],
+      "description": "A truth score on every X profile picture: real audience, fake followers, fair price per post, book or not.",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed": "2026-12-03T04:59:53Z",
+      "version": "1.4.0",
+      "last": {
+        "msg": "Syfer Pro: live checkout key, Chrome Web Store listing for the launch",
+        "date": "2026-12-03T01:24:52Z"
+      }
+    },
+    {
+      "key": "flock",
+      "repo": "Flock",
+      "accent": "#FFC233",
+      "accent2": "#FFE27A",
+      "manifest": "manifest.json",
+      "tag": "cult radar",
+      "tagline": "Spot crypto cults before they trend.",
+      "bullets": [
+        "Live radar of the tickers X talks about",
+        "$ pills next to every name",
+        "Alerts when a cult starts forming"
+      ],
+      "description": "See crypto cults forming on X: live ticker radar, cult score, $ pills by every name, charts and alerts. Not financial advice.",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed": "2026-12-03T04:59:51Z",
+      "version": "1.7.0",
+      "last": {
+        "msg": "Syfer Pro: live checkout key, Chrome Web Store listing for the launch",
+        "date": "2026-12-03T01:24:52Z"
+      }
+    },
+    {
+      "key": "pyre",
+      "repo": "Pyre",
+      "accent": "#FF6A26",
+      "accent2": "#FFC94A",
+      "manifest": "extension/manifest.json",
+      "tag": "reply cleanup",
+      "tagline": "Burn the replies killing your reach.",
+      "bullets": [
+        "Drop your X archive, get the diagnosis",
+        "A model trained on your replies finds the noise",
+        "Deletes it for you, by hand or on autopilot"
+      ],
+      "description": "Drop your X archive: a model trained on your replies finds the noise hurting your reach and deletes it for you.",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed": "2026-12-03T04:59:49Z",
+      "version": "2.2.0",
+      "last": {
+        "msg": "Syfer Pro: live checkout key, Chrome Web Store listing for the launch",
+        "date": "2026-12-03T01:24:53Z"
+      }
+    }
+  ],
+  "feed": [
+    {
+      "repo": "Syfer",
+      "msg": "Apps: coming soon until the Chrome Web Store launch",
+      "date": "2026-12-03T02:22:00Z"
+    },
+    {
+      "repo": "Pyre",
+      "msg": "Syfer Pro: live checkout key, Chrome Web Store listing for the launch",
+      "date": "2026-12-03T01:24:53Z"
+    },
+    {
+      "repo": "Snip",
+      "msg": "Syfer Pro: live checkout key, Chrome Web Store listing for the launch",
+      "date": "2026-12-03T01:24:52Z"
+    },
+    {
+      "repo": "Flock",
+      "msg": "Syfer Pro: live checkout key, Chrome Web Store listing for the launch",
+      "date": "2026-12-03T01:24:52Z"
+    }
+  ]
+}
