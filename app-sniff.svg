@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="292" viewBox="0 0 500 292" role="img" aria-label="Sniff v1.4.0: A truth score on every X account. A 1 to 100 score on every profile picture. Real audience vs fake followers. Fair price per post: book or don't.">
+<title>Sniff v1.4.0: A truth score on every X account. A 1 to 100 score on every profile picture. Real audience vs fake followers. Fair price per post: book or don't.</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+
+.float{animation:float 4.5s ease-in-out infinite alternate}
+@keyframes float{from{transform:translateY(4px)}to{transform:translateY(-6px)}}
+.shadow{animation:shadow 4.5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes shadow{from{transform:scaleX(1);opacity:.5}to{transform:scaleX(.75);opacity:.25}}
+.glow{animation:glow 5s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.55}to{opacity:1}}
+.beam{stroke-dasharray:120 880;animation:beam 7s linear infinite}
+@keyframes beam{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+.dot{animation:dot 1.6s ease-in-out infinite}
+@keyframes dot{50%{opacity:.3}}
+.wave{animation:wave 9s linear infinite}
+.w1{animation-duration:12s;animation-direction:reverse}.w2{animation-duration:15s}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-140px)}}
+.scis{animation:scis 3.2s linear infinite}
+@keyframes scis{from{transform:translateX(290px)}to{transform:translateX(460px)}}
+.ripple{animation:ripple 2.7s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ripple{from{transform:scale(1);opacity:.9}to{transform:scale(5.5);opacity:0}}
+.sweep{animation:sweep 3s linear infinite}
+@keyframes sweep{to{transform:rotate(360deg)}}
+.blip{animation:blip 2.8s ease-in-out infinite}
+@keyframes blip{0%,100%{opacity:0}30%,60%{opacity:1}}
+.ember{animation:ember 3.5s linear infinite}
+@keyframes ember{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-150px);opacity:0}}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+.shine{animation:shine 3.6s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(-80px)}55%,100%{transform:translateX(209.6px)}}
+.halo{animation:halo 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes halo{0%,100%{opacity:.25;transform:scale(1)}50%{opacity:.6;transform:scale(1.06)}}
+.arrow{animation:arrow 1.2s ease-in-out infinite}
+@keyframes arrow{50%{transform:translateX(4px)}}
+
+</style>
+<defs><clipPath id="frame"><rect width="500" height="292" rx="18"/></clipPath>
+<radialGradient id="rg" cx="0.12" cy="0.22" r="0.75"><stop offset="0" stop-color="#9B7CFF" stop-opacity=".26"/><stop offset="1" stop-color="#9B7CFF" stop-opacity="0"/></radialGradient>
+<linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9B7CFF"/><stop offset="1" stop-color="#D9A066"/></linearGradient>
+<linearGradient id="pill" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9B7CFF"/><stop offset="1" stop-color="#D9A066"/></linearGradient>
+<linearGradient id="shineG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="pillClip"><rect x="348.4" y="238" width="129.6" height="36" rx="18"/></clipPath>
+<filter id="halo" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="sweepG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9B7CFF" stop-opacity="0"/><stop offset="1" stop-color="#9B7CFF" stop-opacity=".55"/></linearGradient>
+<linearGradient id="fadeLG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".35" stop-color="#fff" stop-opacity="1"/></linearGradient>
+<mask id="fadeL"><rect width="400" height="292" fill="url(#fadeLG)"/></mask>
+<filter id="rib" x="-10%" y="-80%" width="120%" height="260%"><feGaussianBlur stdDeviation="6"/></filter>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" fill-opacity=".045"/></pattern></defs>
+<g clip-path="url(#frame)">
+<rect width="500" height="292" fill="#06070b"/>
+<rect width="500" height="292" fill="url(#dots)"/>
+<rect width="500" height="292" fill="url(#rg)" class="glow"/>
+<circle cx="440" cy="44" r="3.5" fill="#9B7CFF"/><circle cx="440" cy="44" r="6" fill="none" stroke="#9B7CFF" stroke-width="1.5" class="ripple" style="animation-delay:0s"/><circle cx="440" cy="44" r="6" fill="none" stroke="#9B7CFF" stroke-width="1.5" class="ripple" style="animation-delay:0.9s"/><circle cx="440" cy="44" r="6" fill="none" stroke="#9B7CFF" stroke-width="1.5" class="ripple" style="animation-delay:1.8s"/>
+<ellipse class="shadow" cx="61" cy="111" rx="26.520000000000003" ry="4.5" fill="#9B7CFF" opacity=".4"/>
+<g class="float"><svg x="22" y="24" width="78" height="78" viewBox="5 6 110 110"><defs>
+<linearGradient id="sniffsf1zw4e" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B07448"/><stop offset="1" stop-color="#7E4B2C"/></linearGradient>
+<linearGradient id="sniffsf1zw4f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBEBD6"/><stop offset="1" stop-color="#F1D6B4"/></linearGradient>
+<radialGradient id="sniffsf1zw4n" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#3A3350"/><stop offset="1" stop-color="#14111F"/></radialGradient>
+<radialGradient id="sniffsf1zw4g" cx="50%" cy="55%" r="50%"><stop offset="0" stop-color="#7C5CFF" stop-opacity=".22"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/></radialGradient>
+</defs>
+
+<g>
+<path d="M33 34C15 36 7 58 11 80c2 11 13 14 18 5 6-11 9-29 13-42z" fill="url(#sniffsf1zw4e)"/>
+<path d="M87 34c18 2 26 24 22 46-2 11-13 14-18 5-6-11-9-29-13-42z" fill="url(#sniffsf1zw4e)"/>
+<path d="M60 22c21 0 34 15 34 37 0 24-15 41-34 41S26 83 26 59c0-22 13-37 34-37z" fill="url(#sniffsf1zw4f)"/>
+<path d="M36 36c6-9 14-14 24-14s18 5 24 14c-6 7-14 10-24 10s-18-3-24-10z" fill="#C98B5B"/>
+<path d="M60 24c-3 8-4 20-3 34h6c1-14 0-26-3-34z" fill="#FFF8EE"/>
+<ellipse cx="73.5" cy="58" rx="10" ry="9" fill="#C98B5B"/>
+<g><g><circle cx="46.5" cy="58.5" r="5" fill="#14111F"/><circle cx="73.5" cy="58.5" r="5" fill="#14111F"/><circle cx="48.4" cy="56.8" r="1.8" fill="#fff"/><circle cx="75.4" cy="56.8" r="1.8" fill="#fff"/></g></g>
+<ellipse cx="38" cy="71" rx="5" ry="3" fill="#FF9BB0" opacity=".5"/><ellipse cx="82" cy="71" rx="5" ry="3" fill="#FF9BB0" opacity=".5"/>
+<ellipse cx="60" cy="79" rx="19" ry="14" fill="#FFF8EE"/>
+<path d="M60 76v4M53 81q7 6 14 0" fill="none" stroke="#14111F" stroke-width="2.4" stroke-linecap="round"/>
+<g><path d="M60 64c6 0 10 2 10 6s-5 7-10 7-10-3-10-7 4-6 10-6z" fill="url(#sniffsf1zw4n)"/><ellipse cx="57" cy="66.5" rx="3" ry="1.5" fill="#fff" opacity=".7"/></g>
+</g></svg></g>
+<g class="rise" style="animation-delay:.1s"><text x="116 123.4 130.8 138.2 145.6 160.4 167.8 175.2 182.6 190" y="44" font-size="11" fill="#9B7CFF" letter-spacing="1.2">TRUTHSCORE</text></g>
+<g class="rise" style="animation-delay:.18s"><text x="116" y="80" font-size="30" font-weight="800" class="sans" fill="#ffffff" letter-spacing="-.6">Sniff</text>
+<rect x="218" y="60" width="63.6" height="22" rx="11" fill="#9B7CFF" fill-opacity=".14" stroke="#9B7CFF" stroke-opacity=".45"/><text x="227 234.6 242.2 249.8 257.4 265" y="75.5" font-size="12" fill="#D9A066" font-weight="700">v1.4.0</text>
+<circle class="dot" cx="295.6" cy="71" r="3" fill="#3DF5B5"/>
+<text x="303.6 310.2 316.8 323.4 330 336.6 343.2 356.4 363 376.2 382.8 389.4" y="75" font-size="11" fill="#4a5163">updated03Dec</text></g>
+<g class="rise" style="animation-delay:.3s"><text x="24" y="132" font-size="17.5" font-weight="700" class="sans" fill="#f2f4f8" letter-spacing="-.2">A truth score on every X account.</text></g>
+<g class="rise" style="animation-delay:0.45s"><circle cx="32" cy="157.5" r="8" fill="#9B7CFF" fill-opacity=".16"/><path d="M28.2 157.4l2.6 2.7 5-5.4" fill="none" stroke="#D9A066" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="162" font-size="13.5" class="sans" fill="#c4cad6">A 1 to 100 score on every profile picture</text></g><g class="rise" style="animation-delay:0.57s"><circle cx="32" cy="180.5" r="8" fill="#9B7CFF" fill-opacity=".16"/><path d="M28.2 180.4l2.6 2.7 5-5.4" fill="none" stroke="#D9A066" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="185" font-size="13.5" class="sans" fill="#c4cad6">Real audience vs fake followers</text></g><g class="rise" style="animation-delay:0.69s"><circle cx="32" cy="203.5" r="8" fill="#9B7CFF" fill-opacity=".16"/><path d="M28.2 203.4l2.6 2.7 5-5.4" fill="none" stroke="#D9A066" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="208" font-size="13.5" class="sans" fill="#c4cad6">Fair price per post: book or don't</text></g>
+<line x1="24" y1="224" x2="478" y2="224" stroke="#ffffff" stroke-opacity=".06"/>
+<text x="24 30.6 37.2 43.8 57 63.6 70.2 76.8 90 103.2 109.8 116.4 129.6 136.2 149.4 156 162.6 169.2 175.8 182.4" y="260" font-size="11" fill="#8a93a6">freeplan·proatlaunch</text>
+<rect class="halo" x="348.4" y="238" width="129.6" height="36" rx="18" fill="#9B7CFF" filter="url(#halo)"/>
+<rect x="348.4" y="238" width="129.6" height="36" rx="18" fill="url(#pill)"/>
+<g clip-path="url(#pillClip)"><rect class="shine" x="288.4" y="238" width="60" height="36" fill="url(#shineG)"/></g>
+<text x="368.4" y="261.5" font-size="14.5" font-weight="800" class="sans" fill="#06070b">Get Sniff</text>
+<g class="arrow"><path d="M448 256h11m-4.5-4.5 4.5 4.5-4.5 4.5" fill="none" stroke="#06070b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<path d="M18 .5H482A17.5 17.5 0 0 1 499.5 18V274A17.5 17.5 0 0 1 482 291.5H18A17.5 17.5 0 0 1 .5 274V18A17.5 17.5 0 0 1 18 .5Z" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+<path d="M18 .5H482A17.5 17.5 0 0 1 499.5 18V274A17.5 17.5 0 0 1 482 291.5H18A17.5 17.5 0 0 1 .5 274V18A17.5 17.5 0 0 1 18 .5Z" fill="none" stroke="url(#bg2)" stroke-width="1.6" pathLength="1000" class="beam" stroke-linecap="round"/>
+</svg>
